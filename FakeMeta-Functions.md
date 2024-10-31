@@ -211,17 +211,17 @@ stock find_closest_bone_to_gunshot(victim, Float:endtrace[3])
 ***
 
 # EngFunc_GetAttachment
-Retrieves the position and rotation of a specified attachment point on a model (usually the position of the hands to attach weapon).
+Retrieves the position and rotation of a specified attachment point on a model _(usually the position of the hands to attach weapon)_.
 
 **Syntax**
 ```c
 engfunc(EngFunc_GetAttachment, entity, attachment, Float:position[3], Float:angles[3]);
 ```
 
-- entity: Pointer to the entity (model) with the attachment.
-- attachment: Index of the attachment point to retrieve.
-- position: Output origin vector where the attachment's world position will be stored.
-- angles: Output angle vector where the attachment's rotation angles will be stored.
+- **entity:** Pointer to the entity (model) with the attachment.
+- **attachment:** Index of the attachment point to retrieve.
+- **position:** Output origin vector where the attachment's world position will be stored.
+- **angles:** Output angles vector where the attachment's rotation angles will be stored.
 
 
 ***
