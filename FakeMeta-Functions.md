@@ -605,6 +605,23 @@ engfunc(EngFunc_MoveToOrigin, iEnt, Float:Destination[3], Float:Distance, iMoveT
 
 ***
 
+# EngFunc_WalkMove
+Used to move an NPC entity in "steps".
+
+**Usage:**
+```c
+engfunc(EngFunc_WalkMove, entity, Float:yaw, dist, iMode)
+```
+
+**iMove possible values:**
+```c
+#define WALKMOVE_NORMAL                 0           // Normal walkmove
+#define WALKMOVE_WORLDONLY              1           // Doesn't hit ANY entities, no matter what the solid type
+#define WALKMOVE_CHECKONLY              2           // Move, but don't touch triggers 
+```
+
+***
+
 # EngFunc_PrecacheModel
 Precaches a model or sprite files (see `EngFunc_PrecacheGeneric`).
 
