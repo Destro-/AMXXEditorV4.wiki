@@ -37,11 +37,13 @@ If for example result is `CONTENTS_SKY` then the origin that we see is in the sk
 ***
 
 # EngFunc_GetBonePosition
-[[Image:PlayerSkeleton.jpg|frame|This image shows the locations of the bones, they are marked through blue points. The red point is the player origin.]]
+
+![This image shows the locations of the bones, they are marked through blue points. The red point is the player origin.](https://wiki.alliedmods.net/images/PlayerSkeleton.jpg)
+
 This function allows to get the bone positions of an entity. This is best used on getting specific player origin points.
 
 **NOTE:**
-**This function is broken, see [Fix](https://gamebanana.com/mods/39759)**
+**This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**
 
 [![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM)
 
@@ -205,6 +207,22 @@ stock find_closest_bone_to_gunshot(victim, Float:endtrace[3])
     return bone_nr
 }
 ```
+
+***
+
+# EngFunc_GetAttachment
+Retrieves the position and rotation of a specified attachment point on a model (usually the position of the hands to attach weapon).
+
+**Syntax**
+```c
+engfunc(EngFunc_GetAttachment, entity, attachment, Float:position[3], Float:angles[3]);
+```
+
+- entity: Pointer to the entity (model) with the attachment.
+- attachment: Index of the attachment point to retrieve.
+- position: Output origin vector where the attachment's world position will be stored.
+- angles: Output angle vector where the attachment's rotation angles will be stored.
+
 
 ***
 
