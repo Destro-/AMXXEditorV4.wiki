@@ -606,19 +606,19 @@ engfunc(EngFunc_MoveToOrigin, iEnt, Float:Destination[3], Float:Distance, iMoveT
 ***
 
 # EngFunc_PrecacheModel
-Precaches a model or sprite file.
+Precaches a model or sprite files (see `EngFunc_PrecacheGeneric`).
 
 # EngFunc_PrecacheSound
-Precaches a sound, only for *.wav files (for mp3, see `EngFunc_PrecacheGeneric`).
+Precaches a sound, only for *.wav files (see `EngFunc_PrecacheGeneric`).
 
 # EngFunc_PrecacheGeneric
 Precache all files except for the following:
-- Files with extensions: `.rc`, `.cfg`, `.lst`, `.exe`, `.vbs`, `.com`, `.bat`, `.dll`, `.ini`, `.so`, `.dylib`, `.sys`, `.asi`, `.mix`, `.flt`.
-- Specific files: `halflife.wad`, `pak0.pak`, `xeno.wad`, `autoexec.cfg`. 
+- Files with extensions: `.rc`, `.cfg`, `.lst`, `.exe`, `.vbs`, `.com`, `.bat`, `.dll`, `.ini`, `.so`, `.dylib`, `.sys`, `.asi`, `.mix`, `.flt`
+- Specific files: `halflife.wad`, `pak0.pak`, `xeno.wad`, `autoexec.cfg`
 
-This should be used only when you would need to postpone the precache process in `plugin_init()` or `plugin_cfg()`. Otherwise, you should use `precache_(model/sound/generic)()` native directly in the `plugin_precache()` forward.
-
-It can be useful, for example, when you want to manage models with cvars and avoid registering them in `plugin_precache()` to prevent any issues. You could manage this outside of that forward.
+**Note:**
+- This should be used only when you would need to postpone the precache process in `plugin_init()` or `plugin_cfg()`. Otherwise, you should use `precache_(model/sound/generic)()` native directly in the `plugin_precache()` forward.
+- It can be useful, for example, when you want to manage models with cvars and avoid registering them in `plugin_precache()` to prevent any issues. You could manage this outside of that forward.
 
 **Usage:**
 ```c
