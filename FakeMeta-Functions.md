@@ -40,6 +40,11 @@ If for example result is `CONTENTS_SKY` then the origin that we see is in the sk
 [[Image:PlayerSkeleton.jpg|frame|This image shows the locations of the bones, they are marked through blue points. The red point is the player origin.]]
 This function allows to get the bone positions of an entity. This is best used on getting specific player origin points.
 
+**NOTE:**
+**This function is broken, see [Fix](https://gamebanana.com/mods/39759)**
+
+[![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM)
+
 These are the bones that a player has:
 ```
  Bone 1 Name:  "Bip01"
