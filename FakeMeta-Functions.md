@@ -604,3 +604,50 @@ engfunc(EngFunc_MoveToOrigin, iEnt, Float:Destination[3], Float:Distance, iMoveT
 ```
 
 ***
+
+# EngFunc_PrecacheModel
+Precaches a model or sprite file.
+
+# EngFunc_PrecacheSound
+Precaches a sound, only for *.wav files (for mp3, see `EngFunc_PrecacheGeneric`).
+
+# EngFunc_PrecacheGeneric
+Precache all files except for the following:
+- "autoexec.cfg"
+- Files with extensions: ".rc", ".cfg", ".lst", ".exe", ".vbs", ".com", ".bat", ".dll", ".ini", ".so", ".dylib", ".sys", ".asi", ".mix", ".flt"
+- Specific files: "halflife.wad", "pak0.pak", "xeno.wad"
+
+This should be used only when you would need to postpone the precache process in `plugin_init()` or `plugin_cfg()`. Otherwise, you should use `precache_(model/sound/generic)()` native directly in the `plugin_precache()` forward.
+
+It can be useful, for example, when you want to manage models with cvars and avoid registering them in `plugin_precache()` to prevent any issues. You could manage this outside of that forward.
+
+**Usage:**
+```c
+engfunc(EngFunc_PrecacheModel, "models/MyModel.mdl")
+engfunc(EngFunc_PrecacheModel, "sprites/MySprite.spr")
+
+engfunc(EngFunc_PrecacheSound, "sound/MySound.wav")
+engfunc(EngFunc_PrecacheSound, "MySound2.wav") // Auto-Add "sound/" prefix
+
+engfunc(EngFunc_PrecacheGeneric, "sound/MySound3.mp3")
+```
+It returns the precached index if successful; otherwise, it returns 0.
+
+
+***
+
+# EngFunc_AlertMessage
+Prints an alert message.
+
+**Usage:**
+```c
+engfunc(EngFunc_AlertMessage, AlertType, const Message)
+```
+`AlertType` can be:
+- `at_notice` - shows a message box with the message
+- `at_console` - same as `at_notice`, but forces a `ConPrintf`, printing output to the server console only if 'developer' is 1.
+- `at_aiconsole` - same as `at_console`, but only shown if 'developer' is 2.
+- `at_warning` - 
+- `at_error` - 
+- `at_logged` - prints output to server logs and console.
+
