@@ -489,13 +489,13 @@ All the available decals are stored in the `decals.wad` file (located at your mo
 As a side note, a plugin [Decals/Models Lister](http://forums.alliedmods.net/showthread.php?p=247677) is available to see a list of decals/models index/name (only CS and HL).
 
 **Usage:**
-```pawn
+```c
 DecalIndex = engfunc(EngFunc_DecalIndex, "{bigshot1")
 ```
 `DecalIndex` will have the decal index for "{bigshot1" after the function call.
 
 **Engine Alternative:**
-```pawn
+```c
 DecalIndex = get_decal_index("{bigshot1")
 ```
 [FuncWiki page for get_decal_index()](http://www.amxmodx.org/funcwiki.php?go=func&id=329)
