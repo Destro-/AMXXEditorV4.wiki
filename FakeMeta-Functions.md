@@ -650,3 +650,42 @@ engfunc(EngFunc_AlertMessage, AlertType, const Message)
 - `at_error` - 
 - `at_logged` - prints output to server logs and console.
 
+***
+
+# EngFunc_GetCurrentPlayer
+Get global variable indicating the current or most recent client that triggered the chain of function calls.
+Ideal for use in Orpheu hooks where it is sometimes difficult to convert client_t to an index.
+
+```c
+player = engfunc(EngFunc_GetCurrentPlayer) + 1
+```
+
+***
+
+# EngFunc_CanSkipPlayer
+Returns 1 or 0 depending of client's `cl_lw` cvar value (if `cl_lw` different from `0`, returns 1). This functions is used by the mod for checking if player has weapon prediction enabled. Mod uses CanSkipPlayer on weapons, directly on SendWeaponAnim function.
+
+If client haves `cl_lw` cvar enabled, it means that haves weapon prediction enabled = _no need to send weapons animations_.
+
+**Usage:**
+```pawn
+if(engfunc(EngFunc_CanSkipPlayer(index))
+{
+    // client has weapon prediction enabled
+}
+else
+{
+    // client has weapon prediction disabled, server will sent him everything from his weapons.
+} 
+```
+
+***
+
+# EngFunc_Time
+Returns time in seconds (float) since the game started. Rather the same as tickcount(). It seems to not be used by the mod (it's useless anyway).
+
+**Usage:**
+```pawn
+new Float:flElapsedTime = Float:engfunc(EngFunc_Time)
+server_print("%.2f seconds passed since the server started", flElapsedTime) 
+```
