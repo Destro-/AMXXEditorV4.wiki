@@ -429,5 +429,74 @@ stock get_pvs_players(id, players[32], num, flags[], team[])
     
     return 1
 }
+```
 
 ***
+
+# EngFunc_SetModel
+Properly sets a new model on an entity.
+
+**Syntax:**
+```pawn
+engfunc(EngFunc_SetModel, iEnt, sModel)
+```
+* `iEnt` = Entity index  
+* `sModel` = Model file name to set on entity (ex: "models/player/vip/vip.mdl")
+
+**Engine Alternative:**
+```pawn
+entity_set_model(entity, model[])
+```
+[FuncWiki page for entity_set_model](http://www.amxmodx.org/funcwiki.php?go=func&id=354)
+
+---
+
+# EngFunc_ModelIndex
+Returns a unique index of the model name provided.  
+It's actually the same number that `precache_model()` returns.
+
+A model index is used, for example, in some TE_* messages (TE_LIGHTNING, TE_GLOWSPRITE, etc.). See the `message_const.inc` file.
+
+The model index of an entity is stored in `pev_modelindex`.
+
+**Usage:**
+
+```pawn
+ModelIndex = engfunc(EngFunc_ModelIndex, "models/MyModel.mdl")
+```
+`ModelIndex` will have the model index for "models/MyModel.mdl" after the function call.
+
+---
+
+# EngFunc_ModelFrames
+Returns the frames count of a model.
+
+**Usage:**
+```pawn
+ModelFrames = engfunc(EngFunc_ModelFrames, ModelIndex)
+```
+* `ModelIndex` = The model index. Value you can get from `precache_model()` or [EngFunc_ModelIndex](#EngFunc_ModelIndex).
+
+---
+
+# EngFunc_DecalIndex
+Returns a unique index of the decal name provided.
+
+A decal index is used, for example, in some TE_* messages (TE_PLAYERDECAL, TE_DECAL, etc.). See the `message_const.inc` file.
+
+All the available decals are stored in the `decals.wad` file (located at your mod root directory).
+
+As a side note, a plugin [Decals/Models Lister](http://forums.alliedmods.net/showthread.php?p=247677) is available to see a list of decals/models index/name (only CS and HL).
+
+**Usage:**
+```pawn
+DecalIndex = engfunc(EngFunc_DecalIndex, "{bigshot1")
+```
+`DecalIndex` will have the decal index for "{bigshot1" after the function call.
+
+**Engine Alternative:**
+```pawn
+DecalIndex = get_decal_index("{bigshot1")
+```
+[FuncWiki page for get_decal_index()](http://www.amxmodx.org/funcwiki.php?go=func&id=329)
+
