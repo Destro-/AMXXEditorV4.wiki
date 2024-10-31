@@ -206,7 +206,7 @@ stock find_closest_bone_to_gunshot(victim, Float:endtrace[3])
 # EngFunc_MessageBegin
 This function is used to generate client messages.
 
-## Usage
+### Usage
 **Syntax:**
 ```pawn
 engfunc(EngFunc_MessageBegin, dest, msg_type, Float:fOrigin[3], player)
@@ -285,7 +285,7 @@ This function checks entities that are in the **PVS** of an entity. **It can't b
 
 The function returns the first entity in the **PVS** and then you can traverse through the results using `pev_chain`/`EV_ENT_chain`. A `NULL` value of `pev_chain`/`EV_ENT_chain` indicates the end of the chain.
 
-## Usage
+### Usage
 
 **Syntax:**
 ```pawn
@@ -333,7 +333,7 @@ Returns the first entity found that matches the search criteria.
 - **noise2**: This is the stop sound for doors
 - **noise3**: This is for blocking `game_player_equip` and `player_weaponstrip`
 
-## Usage
+### Usage
 **Syntax:**
 ```pawn
 findEntity = engfunc(EngFunc_FindEntityByString, startEntity, szAttribute[], szValue[])
