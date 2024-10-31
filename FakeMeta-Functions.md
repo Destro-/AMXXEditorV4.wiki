@@ -615,7 +615,7 @@ engfunc(EngFunc_WalkMove, entity, Float:yaw, dist, iMode)
 
 You get yaw using `EngFunc_VecToYaw` to convert vector to yaw _(it returns a float value)_
 
-**iMove possible values:**
+**iMode possible values:**
 ```c
 #define WALKMOVE_NORMAL                 0           // Normal walkmove
 #define WALKMOVE_WORLDONLY              1           // Doesn't hit ANY entities, no matter what the solid type
