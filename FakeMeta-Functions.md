@@ -284,7 +284,7 @@ This function checks entities that are in the **PVS** of an entity. **It can't b
 The function returns the first entity in the **PVS** and then you can traverse through the results using `pev_chain`/`EV_ENT_chain`. A `NULL` value of `pev_chain`/`EV_ENT_chain` indicates the end of the chain.
 
 **Syntax:**
-```pawn
+```c
 engfunc(EngFunc_EntitiesInPVS, player)
 ```
 
@@ -330,7 +330,7 @@ Returns the first entity found that matches the search criteria.
 - **noise3**: This is for blocking `game_player_equip` and `player_weaponstrip`
 
 **Syntax:**
-```pawn
+```c
 findEntity = engfunc(EngFunc_FindEntityByString, startEntity, szAttribute[], szValue[])
 ```
 
@@ -343,12 +343,91 @@ findEntity = engfunc(EngFunc_FindEntityByString, startEntity, szAttribute[], szV
 ```pawn
 stock remove_rotating_doors()
 {
-	// Remove rotating doors
 	new ent = -1;
-
 	while ((ent = engfunc(EngFunc_FindEntityByString, ent, "classname", "func_door_rotating")) != 0)
 	{
 		engfunc(EngFunc_SetOrigin, ent, Float:{8192.0 ,8192.0 ,8192.0}) // move to void space
 	}
 }
 ```
+
+***
+
+# EngFunc_FindClientInPVS
+Returns the next `player` entity in someone's **PVS** using a global loop.
+
+**Syntax:**
+```c
+find_player = engfunc(EngFunc_FindClientInPVS, player)
+```
+
+**Parameters:**
+
+- `player`: Source player. Seek someone within `find_player`'s **PVS**.
+
+Unlike [EntitiesInPVS](#EngFunc_EntitiesInPVS), it does not return a series of chained entities. Instead, it works like a global loop of entities. No matter which source entity you use, this function maintains the last index used and returns the next entity in the source entity **PVS**.
+
+This function must be called several times to find every entity in **PVS** and can also return the source entity, but it can't be called twice inside the same function because it will return the same entity.
+
+**Notes**
+It's not clear what the main purpose of this function is because you can get similar results with [EntitiesInPVS](#EngFunc_EntitiesInPVS).
+
+[CheckVisibility](#EngFunc_CheckVisibility) and [EntitiesInPVS](#EngFunc_EntitiesInPVS) are better functions to use.
+
+***
+
+# EngFunc_CheckVisibility
+This function is used to check if an entity is in your **PVS**.
+
+**It can be used on all entities except worldspawn.**
+
+**Usage:**
+This function has a parameter that must be obtained in a special way, the *pset* parameter.  
+**Note:** The parameter is player only, which means that if you get pset for a player with the ID `1`, when you use this function on an entity, it will check whether that entity is in the **PVS** of the player with ID `1`.
+
+```pawn
+new g_cl_pset[33]
+
+public plugin_init(id)
+{
+    register_forward(FM_AddToFullPack, "pfw_atfp", 1)
+}
+
+public pfw_atfp(es, e, ent, host, flags, player, set)
+{
+    g_cl_pset[host] = set
+    
+    return FMRES_IGNORED
+}
+
+stock is_ent_in_player_pvs(id, entity)
+{
+    return engfunc(EngFunc_CheckVisibility, entity, g_cl_pset[id])
+}
+
+stock get_pvs_players(id, players[32], num, flags[], team[])
+{
+    if (!is_user_connected(id))
+        return 0    
+
+    get_players(players, num, flags, team)
+    
+    for (new i=0; i<num; i++)
+    {
+        if (!is_ent_in_player_pvs(id, players[i]))
+        {
+            num--;
+            
+            for (new j=i; j<num; j++)
+            {
+                players[j] = players[j+1]
+            }
+            
+            i--
+        }
+    }
+    
+    return 1
+}
+
+***
