@@ -437,19 +437,21 @@ stock get_pvs_players(id, players[32], num, flags[], team[])
 Properly sets a new model on an entity.
 
 **Syntax:**
-```pawn
+```c
 engfunc(EngFunc_SetModel, iEnt, sModel)
 ```
 * `iEnt` = Entity index  
 * `sModel` = Model file name to set on entity (ex: "models/player/vip/vip.mdl")
 
 **Engine Alternative:**
-```pawn
+```c
 entity_set_model(entity, model[])
 ```
 [FuncWiki page for entity_set_model](http://www.amxmodx.org/funcwiki.php?go=func&id=354)
 
 ---
+
+***
 
 # EngFunc_ModelIndex
 Returns a unique index of the model name provided.  
@@ -461,12 +463,14 @@ The model index of an entity is stored in `pev_modelindex`.
 
 **Usage:**
 
-```pawn
+```c
 ModelIndex = engfunc(EngFunc_ModelIndex, "models/MyModel.mdl")
 ```
 `ModelIndex` will have the model index for "models/MyModel.mdl" after the function call.
 
 ---
+
+***
 
 # EngFunc_ModelFrames
 Returns the frames count of a model.
@@ -478,6 +482,8 @@ ModelFrames = engfunc(EngFunc_ModelFrames, ModelIndex)
 * `ModelIndex` = The model index. Value you can get from `precache_model()` or [EngFunc_ModelIndex](#EngFunc_ModelIndex).
 
 ---
+
+***
 
 # EngFunc_DecalIndex
 Returns a unique index of the decal name provided.
