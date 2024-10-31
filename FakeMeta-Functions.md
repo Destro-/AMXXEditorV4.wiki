@@ -473,13 +473,13 @@ ModelIndex = engfunc(EngFunc_ModelIndex, "models/MyModel.mdl")
 ***
 
 # EngFunc_ModelFrames
-Returns the frames count of a model.
+Returns the frames count of a sprite (.spr).
 
 **Usage:**
 ```c
-ModelFrames = engfunc(EngFunc_ModelFrames, ModelIndex)
+ModelFrames = engfunc(EngFunc_ModelFrames, model_precache_index)
 ```
-* `ModelIndex` = The model index. Value you can get from `precache_model()` or [EngFunc_ModelIndex](#EngFunc_ModelIndex).
+* `model_precache_index` = The model precache index. Value you can get from `precache_model()` or [EngFunc_ModelIndex](#EngFunc_ModelIndex).
 
 ---
 
@@ -492,7 +492,7 @@ A decal index is used, for example, in some TE_* messages (TE_PLAYERDECAL, TE_DE
 
 All the available decals are stored in the `decals.wad` file (located at your mod root directory).
 
-As a side note, a plugin [Decals/Models Lister](http://forums.alliedmods.net/showthread.php?p=247677) is available to see a list of decals/models index/name (only CS and HL).
+[Decals List](https://forums.alliedmods.net/showthread.php?t=20448)
 
 **Usage:**
 ```c
