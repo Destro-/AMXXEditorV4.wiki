@@ -504,5 +504,103 @@ DecalIndex = engfunc(EngFunc_DecalIndex, "{bigshot1")
 ```c
 DecalIndex = get_decal_index("{bigshot1")
 ```
-[FuncWiki page for get_decal_index()](http://www.amxmodx.org/funcwiki.php?go=func&id=329)
 
+***
+
+# EngFunc_AnimationAutomove
+Plays the selected animation on an entity.
+
+**Usage:**
+```c
+entity_set_float(iEnt, EV_FL_framerate, fFrameRate);
+entity_set_int(iEnt, EV_INT_sequence, iSequence);
+engfunc(EngFunc_AnimationAutomove, iEnt, fTime);
+```
+
+- **fFrameRate**: Frame rate of the desired animation.
+- **iSequence**: Sequence to play.
+- **iEnt**: Source entity.
+- **fTime**: **It seems to not affect the animation. Maybe for internal use.**
+
+First, you have to select the sequence and the desired frame rate. Then you can start the animation.  
+It will run in an endless loop.
+
+It seems to work only on non-player entities.
+
+***
+
+# EngFunc_NumberOfEntities
+Returns the number of entities in the world.
+
+**Usage:**
+```c
+ents = engfunc(EngFunc_NumberOfEntities);
+```
+**Engine alternative:**
+```c
+ents = entity_count();
+```
+
+***
+
+# EngFunc_SetSize
+Sets the bounds of an entity.
+
+**Usage:**
+```c
+engfunc(EngFunc_SetSize, iEnt, Float:fMins[3], Float:fMaxs[3]);
+```
+
+- **iEnt**: Entity index
+- **fMins[3]**: Minimum bounding values (x,y,z)
+- **fMaxs[3]**: Maximum bounding values (x,y,z)
+
+**Engine alternative:**
+```c
+entity_set_size(index, Float:mins[3], Float:maxs[3]);
+```
+
+***
+
+# EngFunc_SetOrigin
+Properly sets a new origin on an entity.
+
+**Usage:**
+```c
+engfunc(EngFunc_SetOrigin, iEnt, Float:Origin[3]);
+```
+
+- **iEnt**: Entity index
+- **Origin[3]**: New origin for the entity (x,y,z)
+
+**Engine alternative:**
+```c
+entity_set_origin(index, Float:NewOrigin[3]);
+```
+
+***
+
+# EngFunc_MoveToOrigin
+Moves an entity a defined distance toward a coordinate.
+
+If the distance between the entity and destination is less than the required distance, the entity will pass over that point.
+
+**Usage:**
+```c
+engfunc(EngFunc_MoveToOrigin, iEnt, Float:Destination[3], Float:Distance, iMoveType);
+```
+
+- **iEnt**: Entity index
+- **Destination[3]**: A coordinate toward which the entity moves
+- **Distance**: The distance to move the entity
+- **iMoveType**: This is the MOVE_* option used for monsters and players to change the behavior of the movement
+
+**Move type possible values:**
+```c
+#define MOVE_NORMAL          0   // normal move in the direction monster is facing
+#define MOVE_STRAFE          1   // moves in direction specified, no matter which way monster is facing
+#define MOVE_STUCK_DIST      32  // if a monster can't step this far, it is stuck.
+#define MOVE_START_TURN_DIST 64  // when this far away from moveGoal, start turning to face next goal
+```
+
+***
