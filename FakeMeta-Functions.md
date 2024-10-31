@@ -26,7 +26,7 @@ The constants that this function returns are these:
 #define CONTENT_FOG                     -19
 ```
 
-### Usage:
+**Usage:**
 ```pawn
 static Float:origin[3]
 static result
@@ -99,7 +99,7 @@ These are the bones that a player has:
  Bone 55 Name: "Bomb"
 ```
 
-### Usage:
+**Usage:**
 ```pawn
 // ENTITY is the player entity id
 // BONE_NUMBER you have to choose from the list above
@@ -206,29 +206,9 @@ stock find_closest_bone_to_gunshot(victim, Float:endtrace[3])
 # EngFunc_MessageBegin
 This function is used to generate client messages.
 
-### Usage
 **Syntax:**
 ```pawn
 engfunc(EngFunc_MessageBegin, dest, msg_type, Float:fOrigin[3], player)
-```
-
-**Example:**
-
-**MSG_ONE/MSG_ONE_UNRELIABLE**
-```pawn
-engfunc(EngFunc_MessageBegin, MSG_ONE_UNRELIABLE, SVC_TEMPENTITY, {0, 0, 0}, id)
-```
-
-**MSG_ALL/MSG_BROADCAST**
-```pawn
-engfunc(EngFunc_MessageBegin, MSG_ALL, SVC_TEMPENTITY, {0, 0, 0}, 0)
-```
-
-**MSG_PAS/MSG_PVS**
-```pawn
-new Float:origin[3] // Origin should be a Float
-pev(id, pev_origin, origin) // Get user origin
-engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, origin, 0) // Pass the origin to calculate PAS/PVS
 ```
 
 **MSG DEST:**
@@ -247,12 +227,30 @@ engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, origin, 0) // Pass the or
 ```
 Before calling another EngFunc_MessageBegin you must call `message_end()`.
 
+**Usage:**
+
+**MSG_ONE/MSG_ONE_UNRELIABLE**
+```pawn
+engfunc(EngFunc_MessageBegin, MSG_ONE_UNRELIABLE, SVC_TEMPENTITY, {0, 0, 0}, id)
+```
+
+**MSG_ALL/MSG_BROADCAST**
+```pawn
+engfunc(EngFunc_MessageBegin, MSG_ALL, SVC_TEMPENTITY, {0, 0, 0}, 0)
+```
+
+**MSG_PAS/MSG_PVS**
+```pawn
+new Float:origin[3] // Origin should be a Float
+pev(id, pev_origin, origin) // Get user origin
+engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, origin, 0) // Pass the origin to calculate PAS/PVS
+```
+
 ***
 
 # EngFunc_FindEntityInSphere
 Find entities within a radius. **The function returns the next entity id after the start entity.**
 
-### Usage
 **Syntax:**
 ```pawn
 engfunc(EngFunc_FindEntityInSphere, entity_to_start, Float:origin[3], Float:radius)
@@ -284,8 +282,6 @@ stock kill_in_radius(id, Float:radius=200.0)
 This function checks entities that are in the **PVS** of an entity. **It can't be used on worldspawn.**
 
 The function returns the first entity in the **PVS** and then you can traverse through the results using `pev_chain`/`EV_ENT_chain`. A `NULL` value of `pev_chain`/`EV_ENT_chain` indicates the end of the chain.
-
-### Usage
 
 **Syntax:**
 ```pawn
@@ -333,7 +329,6 @@ Returns the first entity found that matches the search criteria.
 - **noise2**: This is the stop sound for doors
 - **noise3**: This is for blocking `game_player_equip` and `player_weaponstrip`
 
-### Usage
 **Syntax:**
 ```pawn
 findEntity = engfunc(EngFunc_FindEntityByString, startEntity, szAttribute[], szValue[])
