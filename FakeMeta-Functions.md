@@ -476,7 +476,7 @@ ModelIndex = engfunc(EngFunc_ModelIndex, "models/MyModel.mdl")
 Returns the frames count of a model.
 
 **Usage:**
-```pawn
+```c
 ModelFrames = engfunc(EngFunc_ModelFrames, ModelIndex)
 ```
 * `ModelIndex` = The model index. Value you can get from `precache_model()` or [EngFunc_ModelIndex](#EngFunc_ModelIndex).
