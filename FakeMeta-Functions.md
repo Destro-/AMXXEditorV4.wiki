@@ -36,6 +36,23 @@ If for example result is `CONTENTS_SKY` then the origin that we see is in the sk
 
 ***
 
+# EngFunc_GetAttachment
+Retrieves the position and rotation of a specified attachment point on a model _(usually the position of the hands to attach weapon)_.
+
+**Syntax**
+```c
+engfunc(EngFunc_GetAttachment, entity, attachment, Float:position[3], Float:angles[3]);
+```
+
+- **entity:** Pointer to the entity (model) with the attachment.
+- **attachment:** Index of the attachment point to retrieve.
+- **position:** Output origin vector where the attachment's world position will be stored.
+- **angles:** Output angles vector where the attachment's rotation angles will be stored.
+
+**This function is little broken, See [EngFunc_GetBonePosition](#EngFunc_GetBonePosition).**
+
+***
+
 # EngFunc_GetBonePosition
 
 ![This image shows the locations of the bones, they are marked through blue points. The red point is the player origin.](https://wiki.alliedmods.net/images/PlayerSkeleton.jpg)
@@ -207,22 +224,6 @@ stock find_closest_bone_to_gunshot(victim, Float:endtrace[3])
     return bone_nr
 }
 ```
-
-***
-
-# EngFunc_GetAttachment
-Retrieves the position and rotation of a specified attachment point on a model _(usually the position of the hands to attach weapon)_.
-
-**Syntax**
-```c
-engfunc(EngFunc_GetAttachment, entity, attachment, Float:position[3], Float:angles[3]);
-```
-
-- **entity:** Pointer to the entity (model) with the attachment.
-- **attachment:** Index of the attachment point to retrieve.
-- **position:** Output origin vector where the attachment's world position will be stored.
-- **angles:** Output angles vector where the attachment's rotation angles will be stored.
-
 
 ***
 
