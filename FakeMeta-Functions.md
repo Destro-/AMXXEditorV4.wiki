@@ -209,7 +209,7 @@ This function is used to generate client messages.
 ## Usage
 **Syntax:**
 ```pawn
-engfunc(EngFunc_MessageBegin, dest, msg_type, origin[3] = {0, 0, 0}, player = 0)
+engfunc(EngFunc_MessageBegin, dest, msg_type, Float:fOrigin[3], player)
 ```
 
 **Example:**
@@ -226,9 +226,9 @@ engfunc(EngFunc_MessageBegin, MSG_ALL, SVC_TEMPENTITY, {0, 0, 0}, 0)
 
 **MSG_PAS/MSG_PVS**
 ```pawn
-new Float:fOrigin[3] // Origin should be a Float
-pev(id, pev_origin, fOrigin) // Get user origin
-engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, fOrigin, 0) // Pass the origin to calculate PAS/PVS
+new Float:origin[3] // Origin should be a Float
+pev(id, pev_origin, origin) // Get user origin
+engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, origin, 0) // Pass the origin to calculate PAS/PVS
 ```
 
 **MSG DEST:**
@@ -250,36 +250,34 @@ Before calling another EngFunc_MessageBegin you must call `message_end()`.
 ***
 
 # EngFunc_FindEntityInSphere
-
 Find entities within a radius. **The function returns the next entity id after the start entity.**
 
-![3D diagram to show how the function works.](Image:FindEntityInSphere.png)
-
-If we use:
-
-```pawn
-engfunc(EngFunc_FindEntityInSphere, -1, origin, radius)
-```
-
-In the situation described in the picture, the function call above will return `1`, 
-
-```pawn
-engfunc(EngFunc_FindEntityInSphere, 20, origin, radius)
-```
-
-will return `30` and
-
-```pawn
-engfunc(EngFunc_FindEntityInSphere, 100, origin, radius)
-```
-
-will return `0`, meaning that it didn't find an entity with an id greater than `100`.
-
 ### Usage
-
+**Syntax:**
 ```pawn
-engfunc(EngFunc_FindEntityInSphere, ent_to_start, origin, radius)
+engfunc(EngFunc_FindEntityInSphere, entity_to_start, Float:origin[3], Float:radius)
 ```
+
+**Example:**
+```pawn
+stock kill_in_radius(id, Float:radius=200.0)
+{
+	new Float:origin[3]
+	pev(id, pev_origin, origin)
+	
+	new victim = -1
+
+	while(0 < (victim = engfunc(EngFunc_FindEntityInSphere, victim, origin, radius)) < MAX_PLAYERS)
+	{
+		if(!is_user_alive(victim) && victim != id)
+			continue;
+		
+		user_kill(victim)
+	}
+}
+```
+
+***
 
 # EngFunc_EntitiesInPVS
 
@@ -289,6 +287,12 @@ The function returns the first entity in the **PVS** and then you can traverse t
 
 ## Usage
 
+**Syntax:**
+```pawn
+engfunc(EngFunc_EntitiesInPVS, player)
+```
+
+**Example:**
 ```pawn
 public whatisonPVS(id)
 {
@@ -311,9 +315,12 @@ public whatisonPVS(id)
 }
 ```
 
+***
+
 # EngFunc_FindEntityByString
 Returns the first entity found that matches the search criteria.
-You can use any of the string type attributes of entities:
+
+**You can use any of the string type attributes of entities:**
 - **classname**: Type of entity
 - **globalname**: This is the name of the global variable that can be used to control the state of the entity
 - **model**: The model of the entity
@@ -327,15 +334,26 @@ You can use any of the string type attributes of entities:
 - **noise3**: This is for blocking `game_player_equip` and `player_weaponstrip`
 
 ## Usage
+**Syntax:**
 ```pawn
-iEnt = engfunc(EngFunc_FindEntityByString, iStartEnt, sAttribute, sValue)
+findEntity = engfunc(EngFunc_FindEntityByString, startEntity, szAttribute[], szValue[])
 ```
 
 **Parameters:**
+- `startEntity`: Start searching on this entity (ex: 0 = worldspawn)
+- `szAttribute`: Name of attribute over which we need to search (ex: "classname")
+- `szValue`: Text string that we are searching for (ex: "func_breakable")
 
-- `iStartEnt`: Start searching on this entity (ex: 0 = worldspawn)
-- `sAttribute`: Name of attribute over which we need to search (ex: classname)
-- `sValue`: Text string that we are searching for (ex: func_breakable)
+**Example:**
+```pawn
+stock remove_rotating_doors()
+{
+	// Remove rotating doors
+	new ent = -1;
 
-The function returns the first entity matching the criteria.
-
+	while ((ent = engfunc(EngFunc_FindEntityByString, ent, "classname", "func_door_rotating")) != 0)
+	{
+		engfunc(EngFunc_SetOrigin, ent, Float:{8192.0 ,8192.0 ,8192.0}) // move to void space
+	}
+}
+```
