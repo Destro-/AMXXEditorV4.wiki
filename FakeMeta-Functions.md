@@ -108,10 +108,10 @@ These are the bones that a player has:
 engfunc(EngFunc_GetBonePosition, ENTITY, BONE_NUMBER, Float:bone_origin[3], Float:bone_angles[3])
 ```
 
-### Useful Stocks:
-These stocks are made for CS/CZ, you need to port them to other mods.
-#### get_bone_hitgroup()
-This gets the hitgroup of the bone:
+
+**These stocks are made for CS/CZ, you need to port them to other mods.**
+
+**get_bone_hitgroup():** This gets the hitgroup of the bone.
 ```pawn
 #define BONE_HIT_HEAD		8
 #define BONE_HIT_CHEST		6
@@ -167,8 +167,7 @@ stock get_bone_hitgroup(number)
 }
 ```
 
-#### find_closest_bone_to_gunshot()
-This gets the closest bone to the gunshot (Use this in FM_TraceLine and Ham_TraceAttack):
+**find_closest_bone_to_gunshot():** This gets the closest bone to the gunshot (Use this in FM_TraceLine and Ham_TraceAttack).
 ```pawn
 #define DISTANCE_CLEAR_HIT        2.0
 
@@ -232,7 +231,7 @@ pev(id, pev_origin, fOrigin) // Get user origin
 engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, fOrigin, 0) // Pass the origin to calculate PAS/PVS
 ```
 
-**dest can be:**
+**MSG DEST:**
 ```pawn
 #define MSG_BROADCAST               0        // Unreliable to all, There is not id
 #define MSG_ONE                     1        // Reliable to one (msg_entity)
@@ -246,8 +245,7 @@ engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, fOrigin, 0) // Pass the o
                                              // put in unreliable datagram (could be dropped), there is not origin
 #define MSG_SPEC                    9        // Sends to all spectator proxies
 ```
-
-**Before calling another EngFunc_MessageBegin you must call `message_end()`.**
+Before calling another EngFunc_MessageBegin you must call `message_end()`.
 
 ***
 
