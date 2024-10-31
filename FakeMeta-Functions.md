@@ -606,12 +606,14 @@ engfunc(EngFunc_MoveToOrigin, iEnt, Float:Destination[3], Float:Distance, iMoveT
 ***
 
 # EngFunc_WalkMove
-Used to move an NPC entity in "steps".
+Used to move an NPC entity in `steps`
 
 **Usage:**
 ```c
 engfunc(EngFunc_WalkMove, entity, Float:yaw, dist, iMode)
 ```
+
+You get yaw using `EngFunc_VecToYaw` to convert vector to yaw _(it returns a float value)_
 
 **iMove possible values:**
 ```c
