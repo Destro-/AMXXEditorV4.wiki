@@ -492,7 +492,7 @@ A decal index is used, for example, in some TE_* messages (TE_PLAYERDECAL, TE_DE
 
 All the available decals are stored in the `decals.wad` file (located at your mod root directory).
 
-[Decals List](https://forums.alliedmods.net/showthread.php?t=20448)
+See the [Decals List](https://forums.alliedmods.net/showthread.php?t=20448).
 
 **Usage:**
 ```c
