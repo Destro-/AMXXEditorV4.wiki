@@ -110,7 +110,7 @@ engfunc(EngFunc_GetBonePosition, ENTITY, BONE_NUMBER, Float:bone_origin[3], Floa
 
 ### Useful Stocks:
 These stocks are made for CS/CZ, you need to port them to other mods.
-#### get_bone_hitgroup
+#### get_bone_hitgroup()
 This gets the hitgroup of the bone:
 ```pawn
 #define BONE_HIT_HEAD		8
@@ -167,7 +167,7 @@ stock get_bone_hitgroup(number)
 }
 ```
 
-#### find_closest_bone_to_gunshot
+#### find_closest_bone_to_gunshot()
 This gets the closest bone to the gunshot (Use this in FM_TraceLine and Ham_TraceAttack):
 ```pawn
 #define DISTANCE_CLEAR_HIT        2.0
@@ -202,4 +202,142 @@ stock find_closest_bone_to_gunshot(victim, Float:endtrace[3])
 }
 ```
 
+***
+
+# EngFunc_MessageBegin
+This function is used to generate client messages.
+
+## Usage
+**Syntax:**
+```pawn
+engfunc(EngFunc_MessageBegin, dest, msg_type, origin[3] = {0, 0, 0}, player = 0)
+```
+
+**Example:**
+
+**MSG_ONE/MSG_ONE_UNRELIABLE**
+```pawn
+engfunc(EngFunc_MessageBegin, MSG_ONE_UNRELIABLE, SVC_TEMPENTITY, {0, 0, 0}, id)
+```
+
+**MSG_ALL/MSG_BROADCAST**
+```pawn
+engfunc(EngFunc_MessageBegin, MSG_ALL, SVC_TEMPENTITY, {0, 0, 0}, 0)
+```
+
+**MSG_PAS/MSG_PVS**
+```pawn
+new Float:fOrigin[3] // Origin should be a Float
+pev(id, pev_origin, fOrigin) // Get user origin
+engfunc(EngFunc_MessageBegin, MSG_PAS, SVC_TEMPENTITY, fOrigin, 0) // Pass the origin to calculate PAS/PVS
+```
+
+**dest can be:**
+```pawn
+#define MSG_BROADCAST               0        // Unreliable to all, There is not id
+#define MSG_ONE                     1        // Reliable to one (msg_entity)
+#define MSG_ALL                     2        // Reliable to all, There is not origin
+#define MSG_INIT                    3        // Write to the init datagram (signon datagram)
+#define MSG_PVS                     4        // Ents in PVS of org (Potentially Visible Set)
+#define MSG_PAS                     5        // Ents in PAS of org (Potentially Audible Set)
+#define MSG_PVS_R                   6        // Reliable to PVS (Potentially Visible Set)
+#define MSG_PAS_R                   7        // Reliable to PAS (Potentially Audible Set)
+#define MSG_ONE_UNRELIABLE          8        // Send to one client, but don't put in reliable stream,
+                                             // put in unreliable datagram (could be dropped), there is not origin
+#define MSG_SPEC                    9        // Sends to all spectator proxies
+```
+
+**Before calling another EngFunc_MessageBegin you must call `message_end()`.**
+
+***
+
+# EngFunc_FindEntityInSphere
+
+Find entities within a radius. **The function returns the next entity id after the start entity.**
+
+![3D diagram to show how the function works.](Image:FindEntityInSphere.png)
+
+If we use:
+
+```pawn
+engfunc(EngFunc_FindEntityInSphere, -1, origin, radius)
+```
+
+In the situation described in the picture, the function call above will return `1`, 
+
+```pawn
+engfunc(EngFunc_FindEntityInSphere, 20, origin, radius)
+```
+
+will return `30` and
+
+```pawn
+engfunc(EngFunc_FindEntityInSphere, 100, origin, radius)
+```
+
+will return `0`, meaning that it didn't find an entity with an id greater than `100`.
+
+### Usage
+
+```pawn
+engfunc(EngFunc_FindEntityInSphere, ent_to_start, origin, radius)
+```
+
+# EngFunc_EntitiesInPVS
+
+This function checks entities that are in the **PVS** of an entity. **It can't be used on worldspawn.**
+
+The function returns the first entity in the **PVS** and then you can traverse through the results using `pev_chain`/`EV_ENT_chain`. A `NULL` value of `pev_chain`/`EV_ENT_chain` indicates the end of the chain.
+
+## Usage
+
+```pawn
+public whatisonPVS(id)
+{
+    static next, chain
+    static class[32]
+    
+    next = engfunc(EngFunc_EntitiesInPVS, id)
+    while(next)
+    {
+        pev(next, pev_classname, class, charsmax(class))
+        chain = pev(next, pev_chain)
+        
+        server_print("Found entity in player (%i) PVS: ent(%i) class(%s)", id, next, class)
+        
+        if(!chain)
+            break
+    
+        next = chain
+    }
+}
+```
+
+# EngFunc_FindEntityByString
+Returns the first entity found that matches the search criteria.
+You can use any of the string type attributes of entities:
+- **classname**: Type of entity
+- **globalname**: This is the name of the global variable that can be used to control the state of the entity
+- **model**: The model of the entity
+- **target**: Entity that this entity is handling
+- **targetname**: The name given to this entity that another entity searches for to handle it
+- **netname**: Player or NPC name
+- **message**: Seems to be used mainly to store sound (string). It happens to store other things, depending on the need of the entity
+- **noise**: Noise variables do different things for different ents
+- **noise1**: This is the move sound for doors
+- **noise2**: This is the stop sound for doors
+- **noise3**: This is for blocking `game_player_equip` and `player_weaponstrip`
+
+## Usage
+```pawn
+iEnt = engfunc(EngFunc_FindEntityByString, iStartEnt, sAttribute, sValue)
+```
+
+**Parameters:**
+
+- `iStartEnt`: Start searching on this entity (ex: 0 = worldspawn)
+- `sAttribute`: Name of attribute over which we need to search (ex: classname)
+- `sValue`: Text string that we are searching for (ex: func_breakable)
+
+The function returns the first entity matching the criteria.
 
