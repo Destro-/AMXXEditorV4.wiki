@@ -613,9 +613,8 @@ Precaches a sound, only for *.wav files (for mp3, see `EngFunc_PrecacheGeneric`)
 
 # EngFunc_PrecacheGeneric
 Precache all files except for the following:
-- "autoexec.cfg"
 - Files with extensions: `.rc`, `.cfg`, `.lst`, `.exe`, `.vbs`, `.com`, `.bat`, `.dll`, `.ini`, `.so`, `.dylib`, `.sys`, `.asi`, `.mix`, `.flt`.
-- Specific files: `halflife.wad`, `pak0.pak`, `xeno.wad`.
+- Specific files: `halflife.wad`, `pak0.pak`, `xeno.wad`, `autoexec.cfg`. 
 
 This should be used only when you would need to postpone the precache process in `plugin_init()` or `plugin_cfg()`. Otherwise, you should use `precache_(model/sound/generic)()` native directly in the `plugin_precache()` forward.
 
