@@ -734,3 +734,56 @@ Returns time in seconds (float) since the game started. Rather the same as tickc
 new Float:flElapsedTime = Float:engfunc(EngFunc_Time)
 server_print("%.2f seconds passed since the server started", flElapsedTime) 
 ```
+
+***
+
+# EngFunc_CrosshairAngle
+Adjust HL crosshair position by angles (used for autoaim).
+In CS, it only works for zoom crosshair (FOV < 90).
+
+**Usage:**
+```c
+engfunc(EngFunc_CrosshairAngle, player, Float:pitch, Float:yaw)
+```
+
+***
+
+# EngFunc_FadeClientVolume
+It doesn't work, it's not implemented, source engine prototype.
+
+***
+
+# EngFunc_SetClientMaxspeed
+Set player's max speed (same as set pev_maxspeed).
+
+Resets on weapon change; need to hook item deploy.
+
+**Usage:**
+```c
+engfunc(EngFunc_SetClientMaxspeed, Float:maxspeed)
+```
+
+***
+
+# EngFunc_NumberOfEntities
+Returns the current number of entities in the world.
+
+**Usage:**
+```c
+engfunc(EngFunc_SetClientMaxspeed, Float:maxspeed)
+
+```
+**Engine alternative:**
+```pawn
+native entity_count();
+```
+
+***
+
+# EngFunc_StaticDecal
+Add TE_BSPDECAL to init message (signon datagram)
+
+**Usage:**
+```c
+engfunc(EngFunc_StaticDecal, Float:origin[3], decalIndex, entityIndex, modelIndex)
+```
