@@ -49,20 +49,18 @@ engfunc(EngFunc_GetAttachment, entity, attachment, Float:position[3], Float:angl
 - **position:** Output origin vector where the attachment's world position will be stored.
 - **angles:** Output angles vector where the attachment's rotation angles will be stored.
 
-**This function is little broken, See [EngFunc_GetBonePosition](#EngFunc_GetBonePosition).**
+> [!CAUTION]
+> **This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**,  or use ReAPI `GetBonePosition()`/`GetAttachment()`
 
 ***
 
 # EngFunc_GetBonePosition
-
-![This image shows the locations of the bones, they are marked through blue points. The red point is the player origin.](https://wiki.alliedmods.net/images/PlayerSkeleton.jpg)
-
 This function allows to get the bone positions of an entity. This is best used on getting specific player origin points.
 
-**NOTE:**
-**This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**,  or use ReAPI `GetBonePosition()`/`GetAttachment()`
-
 [![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM)
+
+> [!CAUTION]
+> **This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**,  or use ReAPI `GetBonePosition()`/`GetAttachment()`
 
 These are the bones that a player has:
 ```
@@ -471,7 +469,6 @@ engfunc(EngFunc_SetModel, iEnt, sModel)
 ```c
 entity_set_model(entity, model[])
 ```
-[FuncWiki page for entity_set_model](http://www.amxmodx.org/funcwiki.php?go=func&id=354)
 
 ***
 
