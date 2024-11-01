@@ -12,6 +12,8 @@
 |  <a id="pev_noise1"></a>pev_noise1 | String | Reserved, can be freely used (This is the move sound for doors). |
 |  <a id="pev_noise2"></a>pev_noise2 | String | Reserved, can be freely used (This is the stop sound for doors). |
 |  <a id="pev_noise3"></a>pev_noise3 | String | Reserved, can be freely used |
+|  <a id="pev_weaponmodel2"></a>pev_weaponmodel2 | String | The weapon model other players see as the weapon being carried by the player (p_ models) |
+|  <a id="pev_viewmodel2"></a>pev_viewmodel2 | String | The weapon model displayed to the character in first person (v_ models) |
 |  <a id="pev_chain"></a>pev_chain | Entity | chain searches for EngFunc_EntitiesInPVS |
 |  <a id="pev_dmg_inflictor"></a>pev_dmg_inflictor | Entity | The entity that dealt damage to this entity. (If a gun deals the damage the gun's pev_owner is the entity who dealt the damage). |
 |  <a id="pev_enemy"></a>pev_enemy | Entity | Enemy, used for NPCs |
@@ -129,6 +131,4 @@
 |  <a id="pev_vuser3"></a>pev_vuser3 | Float:[3] | Reserved, can be freely used. |
 |  <a id="pev_vuser4"></a>pev_vuser4 | Float:[3] | Reserved, can be freely used. |
 |  <a id="pev_punchangle"></a>pev_punchangle | Float:[3] | [2] Offset of v_angles usually due to recoil or being shot. pev_punchangles decreases to 0.0 gradually/automatically |
-|  <a id="pev_weaponmodel2"></a>pev_weaponmodel2 | String | The weapon model other players see as the weapon being carried by the player (p_ models) |
-|  <a id="pev_viewmodel2"></a>pev_viewmodel2 | String | The weapon model displayed to the character in first person (v_ models) |
 
