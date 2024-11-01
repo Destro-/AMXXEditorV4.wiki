@@ -813,4 +813,6 @@ enum
 	GROUP_OP_AND = 0,
 	GROUP_OP_NAND
 };
+
+engfunc(EngFunc_SetGroupMask, mask, op)
 ```
