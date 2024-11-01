@@ -1,8 +1,0 @@
-## Mirror:
-#### [[FakeMeta Functions|FakeMeta-Functions]]
-
-## AlliedModders:
-#### [Half-Life 1 Game Events](https://wiki.alliedmods.net/Half-life_1_game_events)
-#### [Half-Life 1 Engine Messages](https://wiki.alliedmods.net/Half-Life_1_Engine_Messages)
-#### [CS Weapons Information](https://wiki.alliedmods.net/CS_Weapons_Information)
-
