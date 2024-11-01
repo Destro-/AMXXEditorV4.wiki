@@ -1,4 +1,3 @@
-
 | Var Name     | Value Type | Description                        |
 |--------------|------------|------------------------------------|
 | pev_classname | String | Type of entity (Value of this controls what code handles the entity's think at pev_nextthink) |
@@ -61,8 +60,8 @@
 | pev_fuser4 | Float | Reserved, can be freely used. |
 | pev_fixangle | Number | 0:nothing, 1:force view angles, 2:add avelocity |
 | pev_modelindex | Number | Model index returned by precache_model. |
-| pev_viewmodel | *String P | Use pev_viewmodel2. The weapon model displayed to the character in first person (v_ models) |
-| pev_weaponmodel | *String P | Use pev_weaponmodel2. The weapon model other players see as the weapon being carried by the player (p_ models) |
+| pev_viewmodel | *String<br>(AllocString) | Use pev_viewmodel2. The weapon model displayed to the character in first person (v_ models) |
+| pev_weaponmodel | *String<br>(AllocString) | Use pev_weaponmodel2. The weapon model other players see as the weapon being carried by the player (p_ models) |
 | pev_movetype | Number | Movement Type Constant. Further detail later |
 | pev_solid | Number | Solid Type Constant.<br>SOLID_NOT = No clipping, No touching, No hitboxes<br>SOLID_TRIGGER = No clipping, Touching, No hitboxes<br>SOLID_BBOX = Clipping, Touching, Hitboxes<br>SOLID_SLIDEBOX =	Clipping, Touching, Hitboxes, Friction when moving, Players and monsters use this<br>SOLID_BSP = No Clipping, Touching, Hitboxes |
 | pev_skin | Number | Selects the skin the model displays. Most models only have 1 skin (skin 0). |
@@ -115,8 +114,8 @@
 | pev_angles | Float:[3] | Angles for model rendering.<br>[0] = Verticle (90=Looking down \| -90=Looking up)<br>[1] = Horizontal (-180/180 = Looking backward \| 90 = Looking Left \| -90 = Looking Right \| 0 = Looking Straight) |
 | pev_avelocity | Float:[3] | Rotating Velocity (More Research Coming) |
 | pev_v_angle | Float:[3] | Angles for player view rendering. Same numbers as angles. |
-| pev_endpos | Float:[3] | [3] |
-| pev_startpos | Float:[3] | [3] |
+| pev_endpos | Float:[3] |  |
+| pev_startpos | Float:[3] |  |
 | pev_absmin | Float:[3] | These 2 variables are used by the engine for calculations and are set automatically for all entities<br>pev_origin[i] + pev_mins[i] - 1 |
 | pev_absmax | Float:[3] | pev_origin[i] + pev_maxs[i] + 1 |
 | pev_mins | Float:[3] | Negative distance away from the origin on each axis the entity is touchable / clippable |
@@ -131,4 +130,3 @@
 | pev_punchangle | Float:[3] | [2] Offset of v_angles usually due to recoil or being shot. pev_punchangles decreases to 0.0 gradually/automatically |
 | pev_weaponmodel2 | String | The weapon model other players see as the weapon being carried by the player (p_ models) |
 | pev_viewmodel2 | String | The weapon model displayed to the character in first person (v_ models) |
-
