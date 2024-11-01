@@ -790,8 +790,21 @@ engfunc(EngFunc_StaticDecal, Float:origin[3], decalIndex, entityIndex, modelInde
 
 ***
 
-# EngFunc_BuildSoundMsg,
-Based on `svc_sound`, same as `emit_sound()`
+# EngFunc_EmitSound
+# EngFunc_BuildSoundMsg
+Based on `svc_sound`, same as `emit_sound()`, 
+
+***
+
+# EngFunc_EmitAmbientSound
+Based on `svc_spawnstaticsound`
+
+```pawn
+#define SND_SPAWNING        (1<<8)      // we're spawing, used in some cases for ambients (add to init message, signon datagram)
+#define SND_STOP            (1<<5)      // stop sound
+#define SND_CHANGE_VOL      (1<<6)      // change sound vol
+#define SND_CHANGE_PITCH    (1<<7)      // change sound pitch
+```
 
 ***
 
@@ -815,4 +828,16 @@ enum
 };
 
 engfunc(EngFunc_SetGroupMask, mask, op)
+```
+
+***
+
+# EngFunc_GetClientListening
+# EngFunc_SetClientListening
+
+See mutemenu plugin.
+
+```pawn
+engfunc(EngFunc_GetClientListening, iReceiver, iSender)
+engfunc(EngFunc_SetClientListening, iReceiver, iSender, bool:Listen)
 ```
