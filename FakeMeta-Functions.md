@@ -794,16 +794,26 @@ engfunc(EngFunc_StaticDecal, Float:origin[3], decalIndex, entityIndex, modelInde
 # EngFunc_BuildSoundMsg
 Based on `svc_sound`, same as `emit_sound()`, 
 
+```c
+engfunc(EngFunc_EmitSound, entity, channel, const sound[], Float:volume, Float:attenuation, flags, pitch)
+
+```
+
 ***
 
 # EngFunc_EmitAmbientSound
 Based on `svc_spawnstaticsound`
 
+
 ```pawn
+engfunc(EngFunc_EmitAmbientSound, entity, Float:origin[3], const sound[], Float:volume, Float:attenuation, flags, pitch)
+
+// Flags:
 #define SND_SPAWNING        (1<<8)      // we're spawing, used in some cases for ambients (add to init message, signon datagram)
 #define SND_STOP            (1<<5)      // stop sound
 #define SND_CHANGE_VOL      (1<<6)      // change sound vol
 #define SND_CHANGE_PITCH    (1<<7)      // change sound pitch
+
 ```
 
 ***
