@@ -60,9 +60,9 @@ engfunc(EngFunc_GetAttachment, entity, attachment, Float:position[3], Float:angl
 This function allows to get the bone positions of an entity. This is best used on getting specific player origin points.
 
 **NOTE:**
-**This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**
+**This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**,  or use ReAPI `GetBonePosition()`/`GetAttachment()`
 
-[![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM), or use ReAPI `GetBonePosition()`/`GetAttachment()`
+[![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM)
 
 These are the bones that a player has:
 ```
