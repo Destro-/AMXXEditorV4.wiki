@@ -834,10 +834,9 @@ engfunc(EngFunc_SetGroupMask, mask, op)
 
 # EngFunc_GetClientListening
 # EngFunc_SetClientListening
+See mutemenu plugin.
 
-```pawn
+```c
 engfunc(EngFunc_GetClientListening, iReceiver, iSender)
 engfunc(EngFunc_SetClientListening, iReceiver, iSender, bool:Listen)
-
-//  See mutemenu plugin.
 ```
