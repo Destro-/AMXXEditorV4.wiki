@@ -14,6 +14,8 @@
 |  <a id="pev_noise3"></a>pev_noise3 | String | Reserved, can be freely used |
 |  <a id="pev_weaponmodel2"></a>pev_weaponmodel2 | String | The weapon model other players see as the weapon being carried by the player (p_ models) |
 |  <a id="pev_viewmodel2"></a>pev_viewmodel2 | String | The weapon model displayed to the character in first person (v_ models) |
+|  <a id="pev_viewmodel"></a>pev_viewmodel | *String<br>(AllocString) | Use pev_viewmodel2. The weapon model displayed to the character in first person (v_ models) |
+|  <a id="pev_weaponmodel"></a>pev_weaponmodel | *String<br>(AllocString) | Use pev_weaponmodel2. The weapon model other players see as the weapon being carried by the player (p_ models) |
 |  <a id="pev_chain"></a>pev_chain | Entity | chain searches for EngFunc_EntitiesInPVS |
 |  <a id="pev_dmg_inflictor"></a>pev_dmg_inflictor | Entity | The entity that dealt damage to this entity. (If a gun deals the damage the gun's pev_owner is the entity who dealt the damage). |
 |  <a id="pev_enemy"></a>pev_enemy | Entity | Enemy, used for NPCs |
@@ -63,8 +65,6 @@
 |  <a id="pev_fuser4"></a>pev_fuser4 | Float | Reserved, can be freely used. |
 |  <a id="pev_fixangle"></a>pev_fixangle | Number | 0:nothing, 1:force view angles, 2:add avelocity |
 |  <a id="pev_modelindex"></a>pev_modelindex | Number | Model index returned by precache_model. |
-|  <a id="pev_viewmodel"></a>pev_viewmodel | *String<br>(AllocString) | Use pev_viewmodel2. The weapon model displayed to the character in first person (v_ models) |
-|  <a id="pev_weaponmodel"></a>pev_weaponmodel | *String<br>(AllocString) | Use pev_weaponmodel2. The weapon model other players see as the weapon being carried by the player (p_ models) |
 |  <a id="pev_movetype"></a>pev_movetype | Number | Movement Type Constant. Further detail later |
 |  <a id="pev_solid"></a>pev_solid | Number | Solid Type Constant.<br>SOLID_NOT = No clipping, No touching, No hitboxes<br>SOLID_TRIGGER = No clipping, Touching, No hitboxes<br>SOLID_BBOX = Clipping, Touching, Hitboxes<br>SOLID_SLIDEBOX =	Clipping, Touching, Hitboxes, Friction when moving, Players and monsters use this<br>SOLID_BSP = No Clipping, Touching, Hitboxes |
 |  <a id="pev_skin"></a>pev_skin | Number | Selects the skin the model displays. Most models only have 1 skin (skin 0). |
