@@ -781,9 +781,36 @@ native entity_count();
 ***
 
 # EngFunc_StaticDecal
-Add TE_BSPDECAL to init message (signon datagram)
+Add `TE_BSPDECAL` to init message _(signon datagram)_
 
 **Usage:**
 ```c
 engfunc(EngFunc_StaticDecal, Float:origin[3], decalIndex, entityIndex, modelIndex)
+```
+
+***
+
+# EngFunc_BuildSoundMsg,
+Based on `svc_sound`, same as `emit_sound()`
+
+***
+
+# EngFunc_SetGroupMask
+ That function determines visibility and collision between entities.
+
+- **Entity Grouping:** Each entity has a `groupinfo` variable (of type `int`) that categorizes it into different groups.
+  
+- **Group Mask and Operation:** 
+  - The function `PF_SetGroupMask` sets the global variables `g_groupmask` and `g_groupop`, which define how collisions are handled based on `groupinfo`.
+  
+- **Collision Logic:**
+  - **AND Operation (g_groupop == GROUP_OP_AND):** An entity will continue processing if its `groupinfo` does **not** match the `groupinfo` of the invoking entity. In other words, it will only interact with entities that share no common bits in their `groupinfo`.
+  - **NAND Operation (g_groupop == GROUP_OP_NAND):** An entity will continue processing if there is any overlap in `groupinfo` between the invoking entity and the other entity. Essentially, entities with the same `groupinfo` will **not** collide.
+
+```c
+enum
+{
+	GROUP_OP_AND = 0,
+	GROUP_OP_NAND
+};
 ```
