@@ -473,8 +473,6 @@ entity_set_model(entity, model[])
 ```
 [FuncWiki page for entity_set_model](http://www.amxmodx.org/funcwiki.php?go=func&id=354)
 
----
-
 ***
 
 # EngFunc_ModelIndex
@@ -492,8 +490,6 @@ ModelIndex = engfunc(EngFunc_ModelIndex, "models/MyModel.mdl")
 ```
 `ModelIndex` will have the model index for "models/MyModel.mdl" after the function call.
 
----
-
 ***
 
 # EngFunc_ModelFrames
@@ -504,8 +500,6 @@ Returns the frames count of a sprite (.spr).
 ModelFrames = engfunc(EngFunc_ModelFrames, model_precache_index)
 ```
 * `model_precache_index` = The model precache index. Value you can get from `precache_model()` or [EngFunc_ModelIndex](#EngFunc_ModelIndex).
-
----
 
 ***
 
