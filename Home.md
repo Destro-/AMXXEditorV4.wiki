@@ -1,8 +1,5 @@
 ## Mirror:
-
 #### [[FakeMeta Functions|FakeMeta-Functions]]
-
-
 
 ## AlliedModders:
 #### [Half-Life 1 Game Events](https://wiki.alliedmods.net/Half-life_1_game_events)
