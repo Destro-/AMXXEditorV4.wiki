@@ -62,7 +62,7 @@ This function allows to get the bone positions of an entity. This is best used o
 **NOTE:**
 **This function is little broken, see [Fix](https://gamebanana.com/mods/39759)**
 
-[![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM)
+[![GetAttachment & GetBonePosition fix](https://img.youtube.com/vi/5K14uhLasoM/0.jpg)](https://www.youtube.com/watch?v=5K14uhLasoM), or use ReAPI `GetBonePosition()`/`GetAttachment()`
 
 These are the bones that a player has:
 ```
