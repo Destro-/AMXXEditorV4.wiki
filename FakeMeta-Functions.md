@@ -631,6 +631,7 @@ engfunc(EngFunc_MoveToOrigin, iEnt, Float:Destination[3], Float:Distance, iMoveT
 
 # EngFunc_WalkMove
 Used to move an NPC entity in `steps`
+
 It is recommended to use `MOVETYPE_STEP`
 
 **Usage:**
