@@ -33,6 +33,8 @@
 
   **Use Case**: Often used for rendering intense effects like fire, explosions, or bright lights, which require a glowing or "hot" look as they intensify the colors they overlay.
 
+<br>
+<br>
 
 # Render FX
 - ### `kRenderFxNone = 0`  
