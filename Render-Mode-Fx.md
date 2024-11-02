@@ -89,7 +89,7 @@
   A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance.
 
 - ### `kRenderFxDeadPlayer`  
-  Renders a player entity as dead. The `kRenderAmt` parameter is used to track the player index.
+  Renders a player entity as dead ???. `kRenderAmt` is the player index???.
 
 - ### `kRenderFxExplode`  
   Causes the object to grow rapidly in scale, simulating an explosion effect.
