@@ -40,109 +40,65 @@
 - ### `kRenderFxNone`  
   **Description**: No special rendering effect. The object is rendered as-is, without any additional animation or visual modification.
 
-  **Use Case**: Default for objects that don’t require any visual effects.
-
 - ### `kRenderFxPulseSlow`  
   **Description**: Causes the object's transparency or brightness to "pulse" slowly, fading in and out over time.
-
-  **Use Case**: Good for creating subtle attention-grabbing effects on objects, such as a slowly pulsating energy field.
 
 - ### `kRenderFxPulseFast`  
   **Description**: Similar to `kRenderFxPulseSlow` but with a faster pulsing speed.
 
-  **Use Case**: Used for objects requiring a more noticeable or urgent pulsing effect, like a blinking light.
-
 - ### `kRenderFxPulseSlowWide`  
   **Description**: A slow pulse effect with a wider range of fade, giving the object a stronger appearance at the peak of the pulse.
-
-  **Use Case**: Useful for larger objects or effects that need a prominent pulsing effect.
 
 - ### `kRenderFxPulseFastWide`  
   **Description**: A fast pulse effect with a wider range, creating a high-impact pulsing effect with rapid, intense changes in brightness or transparency.
 
-  **Use Case**: Ideal for quickly pulsing visual elements that need to stand out, such as emergency lights.
-
 - ### `kRenderFxFadeSlow`  
   **Description**: Causes the object to fade out slowly over time.
-
-  **Use Case**: Commonly used for objects or entities that should disappear gradually, like lingering smoke or magic effects.
 
 - ### `kRenderFxFadeFast`  
   **Description**: Similar to `kRenderFxFadeSlow` but fades out quickly.
 
-  **Use Case**: Used when an object or effect should disappear swiftly, such as a quick smoke puff or spark.
-
 - ### `kRenderFxSolidSlow`  
   **Description**: Slowly makes an object fully solid _(non-transparent)_.
-
-  **Use Case**: Used to introduce objects gradually into the scene.
 
 - ### `kRenderFxSolidFast`  
   **Description**: Quickly makes an object fully solid.
 
-  **Use Case**: Effective for objects that should appear rapidly, like sudden barriers or materializing objects.
-
 - ### `kRenderFxStrobeSlow`  
   **Description**: Applies a slow strobe effect, making the object flicker on and off at a steady pace.
-
-  **Use Case**: Suitable for emergency lighting or low-visibility warning effects.
 
 - ### `kRenderFxStrobeFast`  
   **Description**: A faster strobe effect for high-urgency flickering.
 
-  **Use Case**: Often used for alarm lights or intense warning indicators.
-
 - ### `kRenderFxStrobeFaster`  
   **Description**: An even faster strobe effect, creating a rapid flicker.
-
-  **Use Case**: Commonly used in high-intensity warning systems or chaotic visual effects.
 
 - ### `kRenderFxFlickerSlow`  
   **Description**: Causes the object to flicker slowly, simulating unstable or flickering lighting.
 
-  **Use Case**: Ideal for environmental effects, such as a flickering light bulb or unstable energy source.
-
 - ### `kRenderFxFlickerFast`  
   **Description**: Faster flicker effect to simulate rapid lighting changes.
-
-  **Use Case**: Suitable for effects like malfunctioning electronics or quick environmental flickers.
 
 - ### `kRenderFxNoDissipation`  
   **Description**: Stops the object from fading or dissipating. The object will remain visible without any automatic fade-out.
 
-  **Use Case**: Useful for static effects or persistent entities that should not disappear.
-
 - ### `kRenderFxDistort`  
   **Description**: Adds distortion effects, such as scale, translation, or flickering, to make the object appear wavy or shifting.
-
-  **Use Case**: Often used for energy effects, heat waves, or entities meant to appear unstable.
 
 - ### `kRenderFxHologram`  
   **Description**: A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance.
 
-  **Use Case**: Ideal for objects that need to appear projected, semi-real, or ghostly.
-
 - ### `kRenderFxDeadPlayer`  
   **Description**: Renders a player entity as dead. The `kRenderAmt` parameter is used to track the player index.
-
-  **Use Case**: Used for representing a player’s corpse or status as deceased in multiplayer settings.
 
 - ### `kRenderFxExplode`  
   **Description**: Causes the object to grow rapidly in scale, simulating an explosion effect.
 
-  **Use Case**: Effective for objects or entities that should appear to explode or burst.
-
 - ### `kRenderFxGlowShell`  
   **Description**: Adds a glowing shell around the object, giving it an aura or outline that emits light.
-
-  **Use Case**: Commonly used for highlighting objects, giving them a magical or radiating effect.
 
 - ### `kRenderFxClampMinScale`  
   **Description**: Prevents a sprite object from scaling below a minimum size, ensuring it remains visible even when far away.
 
-  **Use Case**: Useful for maintaining the visibility of sprites like distant lights.
-
 - ### `kRenderFxLightMultiplier`  
   **Description**: Multiplies the light on the object based on the value in `iuser2`, allowing for dynamic adjustments of brightness.
-
-  **Use Case**: Used to alter brightness based on game context, such as changing ambient light or specific lighting effects.
