@@ -38,67 +38,67 @@
 
 # Render FX
 - ### `kRenderFxNone`  
-  **Description**: No special rendering effect. The object is rendered as-is, without any additional animation or visual modification.
+  No special rendering effect. The object is rendered as-is, without any additional animation or visual modification.
 
 - ### `kRenderFxPulseSlow`  
-  **Description**: Causes the object's transparency or brightness to "pulse" slowly, fading in and out over time.
+  Causes the object's transparency or brightness to "pulse" slowly, fading in and out over time.
 
 - ### `kRenderFxPulseFast`  
-  **Description**: Similar to `kRenderFxPulseSlow` but with a faster pulsing speed.
+  Similar to `kRenderFxPulseSlow` but with a faster pulsing speed.
 
 - ### `kRenderFxPulseSlowWide`  
-  **Description**: A slow pulse effect with a wider range of fade, giving the object a stronger appearance at the peak of the pulse.
+  A slow pulse effect with a wider range of fade, giving the object a stronger appearance at the peak of the pulse.
 
 - ### `kRenderFxPulseFastWide`  
-  **Description**: A fast pulse effect with a wider range, creating a high-impact pulsing effect with rapid, intense changes in brightness or transparency.
+  A fast pulse effect with a wider range, creating a high-impact pulsing effect with rapid, intense changes in brightness or transparency.
 
 - ### `kRenderFxFadeSlow`  
-  **Description**: Causes the object to fade out slowly over time.
+  Causes the object to fade out slowly over time.
 
 - ### `kRenderFxFadeFast`  
-  **Description**: Similar to `kRenderFxFadeSlow` but fades out quickly.
+  Similar to `kRenderFxFadeSlow` but fades out quickly.
 
 - ### `kRenderFxSolidSlow`  
-  **Description**: Slowly makes an object fully solid _(non-transparent)_.
+  Slowly makes an object fully solid _(non-transparent)_.
 
 - ### `kRenderFxSolidFast`  
-  **Description**: Quickly makes an object fully solid.
+  Quickly makes an object fully solid.
 
 - ### `kRenderFxStrobeSlow`  
-  **Description**: Applies a slow strobe effect, making the object flicker on and off at a steady pace.
+  Applies a slow strobe effect, making the object flicker on and off at a steady pace.
 
 - ### `kRenderFxStrobeFast`  
-  **Description**: A faster strobe effect for high-urgency flickering.
+  A faster strobe effect for high-urgency flickering.
 
 - ### `kRenderFxStrobeFaster`  
-  **Description**: An even faster strobe effect, creating a rapid flicker.
+  An even faster strobe effect, creating a rapid flicker.
 
 - ### `kRenderFxFlickerSlow`  
-  **Description**: Causes the object to flicker slowly, simulating unstable or flickering lighting.
+  Causes the object to flicker slowly, simulating unstable or flickering lighting.
 
 - ### `kRenderFxFlickerFast`  
-  **Description**: Faster flicker effect to simulate rapid lighting changes.
+  Faster flicker effect to simulate rapid lighting changes.
 
 - ### `kRenderFxNoDissipation`  
-  **Description**: Stops the object from fading or dissipating. The object will remain visible without any automatic fade-out.
+  Stops the object from fading or dissipating. The object will remain visible without any automatic fade-out.
 
 - ### `kRenderFxDistort`  
-  **Description**: Adds distortion effects, such as scale, translation, or flickering, to make the object appear wavy or shifting.
+  Adds distortion effects, such as scale, translation, or flickering, to make the object appear wavy or shifting.
 
 - ### `kRenderFxHologram`  
-  **Description**: A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance.
+  A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance.
 
 - ### `kRenderFxDeadPlayer`  
-  **Description**: Renders a player entity as dead. The `kRenderAmt` parameter is used to track the player index.
+  Renders a player entity as dead. The `kRenderAmt` parameter is used to track the player index.
 
 - ### `kRenderFxExplode`  
-  **Description**: Causes the object to grow rapidly in scale, simulating an explosion effect.
+  Causes the object to grow rapidly in scale, simulating an explosion effect.
 
 - ### `kRenderFxGlowShell`  
-  **Description**: Adds a glowing shell around the object, giving it an aura or outline that emits light.
+  Adds a glowing shell around the object, giving it an aura or outline that emits light.
 
 - ### `kRenderFxClampMinScale`  
-  **Description**: Prevents a sprite object from scaling below a minimum size, ensuring it remains visible even when far away.
+  Prevents a sprite object from scaling below a minimum size, ensuring it remains visible even when far away.
 
 - ### `kRenderFxLightMultiplier`  
-  **Description**: Multiplies the light on the object based on the value in `iuser2`, allowing for dynamic adjustments of brightness.
+  Multiplies the light on the object based on the value in `iuser2`, allowing for dynamic adjustments of brightness.
