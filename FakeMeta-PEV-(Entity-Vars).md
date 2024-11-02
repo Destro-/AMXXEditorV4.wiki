@@ -96,6 +96,26 @@ Reserved, can be freely used.
       </td>
     </tr>
     <tr>
+      <td>pev_viewmodel</td>
+      <td>*String<br>(AllocString)</td>
+      <td>
+
+> [!CAUTION]
+> **Use pev_viewmodel2.**<br>
+> The weapon model displayed to the character in first person (v_ models)
+      </td>
+    </tr>
+    <tr>
+      <td>pev_weaponmodel</td>
+      <td>*String<br>(AllocString)</td>
+      <td>
+
+> [!CAUTION]
+> **Use pev_weaponmodel2.**<br>
+> The weapon model other players see as the weapon being carried by the player (p_ models)
+      </td>
+    </tr>
+    <tr>
       <td>pev_chain</td>
       <td>Entity</td>
       <td>
@@ -442,7 +462,7 @@ The interval for inflicting the next tick of damage. For damages such as poisoni
       <td>Float</td>
       <td>
 
-Duration of the oxygen in the radiation suit `(prevent damage from radiation, drowning and toxic air)`.
+Duration of the oxygen in the radiation suit _(prevent damage from radiation, drowning and toxic air)_.
 <br><br>
 `get_gametime() + duration`
 <br>
@@ -521,7 +541,11 @@ Reserved, can be freely used.
       <td>Number</td>
       <td>
 
-0:nothing, 1:force view angles, 2:add avelocity
+**0:** Nothing.
+<br>
+**1:** Force view angles.
+<br>
+**2:** Add avelocity.
       </td>
     </tr>
     <tr>
@@ -529,23 +553,7 @@ Reserved, can be freely used.
       <td>Number</td>
       <td>
 
-Model index returned by precache_model.
-      </td>
-    </tr>
-    <tr>
-      <td>pev_viewmodel</td>
-      <td>*String<br>(AllocString)</td>
-      <td>
-
-Use pev_viewmodel2. The weapon model displayed to the character in first person (v_ models)
-      </td>
-    </tr>
-    <tr>
-      <td>pev_weaponmodel</td>
-      <td>*String<br>(AllocString)</td>
-      <td>
-
-Use pev_weaponmodel2. The weapon model other players see as the weapon being carried by the player (p_ models)
+Model index returned by `precache_model()` or `EngFunc_ModelIndex`.
       </td>
     </tr>
     <tr>
