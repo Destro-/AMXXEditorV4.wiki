@@ -1,34 +1,40 @@
 
 # Render Mode
 - ### `kRenderNormal`  
+  `0`<br>
   **Description**: Standard rendering mode with no transparency effect. The object's colors are rendered directly to the screen without blending with the background.
 
   **Use Case**: Useful for solid objects that should be fully opaque.
 
 - ### `kRenderTransColor`  
+  `1`<br>
   **Description**: Blends the object’s color with the background using a constant alpha value. The formula used is:
   `c * a + dest * (1 - a)`, where `c` is the object's color, `a` is the alpha value, and `dest` is the background color.
 
   **Use Case**: Suitable for color-based transparency effects where the entire object fades uniformly based on a single alpha.
 
 - ### `kRenderTransTexture`  
+  `2`<br>
   **Description**: Similar to `kRenderTransColor` but uses the alpha channel of the object's texture to control transparency per pixel. The formula applied is:
   `src * a + dest * (1 - a)`, where `src` is the object's texture color, and `a` varies per pixel according to the texture’s alpha values.
 
   **Use Case**: Ideal for rendering objects with varying transparency across their surface, such as glass or transparent textures.
 
 - ### `kRenderGlow`  
+  `3`<br>
   **Description**: Renders the object with a glowing effect by blending the object's color with the background color without checking the Z-buffer. This means the object will render on top of everything else, ignoring depth.
 
   **Use Case**: Perfect for glowing objects that should appear on top of other objects or through walls, such as lights, lasers, or magical effects.
 
 - ### `kRenderTransAlpha`  
+  `4`<br>
   **Description**: Blends the object's color and background using the source's per-pixel alpha values directly:
   `src * srca + dest * (1 - srca)`, where `srca` is the object's texture alpha at each pixel. This method allows each pixel’s transparency to vary based on the texture’s alpha data.
 
   **Use Case**: Commonly used for objects with gradual transparency changes across their surface, such as shadows or semi-transparent decals.
 
 - ### `kRenderTransAdd`  
+  `5`<br>
   **Description**: Uses an additive blending effect where the object's color values are added directly to the background colors. This creates a brightening effect where higher values result in a stronger additive appearance, useful for special effects.
 
   **Use Case**: Often used for rendering intense effects like fire, explosions, or bright lights, which require a glowing or "hot" look as they intensify the colors they overlay.
@@ -59,10 +65,10 @@
   `6:` Similar to `kRenderFxFadeSlow` but fades out quickly.
 
 - ### `kRenderFxSolidSlow`  
-  7: Slowly makes an object fully solid _(non-transparent)_.
+  `7:` Slowly makes an object fully solid _(non-transparent)_.
 
 - ### `kRenderFxSolidFast`  
-  8: Quickly makes an object fully solid.
+  `8:` Quickly makes an object fully solid.
 
 - ### `kRenderFxStrobeSlow`  
   `9:` Applies a slow strobe effect, making the object flicker on and off at a steady pace.
