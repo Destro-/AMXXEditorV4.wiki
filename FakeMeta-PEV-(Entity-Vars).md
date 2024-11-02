@@ -313,7 +313,7 @@ The time to start the animation of the sequence _(if sequence is running this is
       <td>Float</td>
       <td>
 
-The frames per second _(FPS)_ the current sequence is playing at _(-8x to 8x)_.
+The frames per second _(FPS)_ the current sequence is playing at _(-8.0x to 8.0x)_.
       </td>
     </tr>
     <tr>
@@ -408,7 +408,7 @@ Amount of damage entity was hit for.
       <td>Float</td>
       <td>
 
-Stored damage value
+Stored damage value.
       </td>
     </tr>
     <tr>
@@ -424,7 +424,14 @@ Damage type that this entity got hit by _(DMG_ constants)_.
       <td>Float</td>
       <td>
 
-On grenades, the time _(in relevance to get_gametime())_ at which the explosion should take place.
+**Player:** Time until next tick of lava and toxic slime damage.
+<br>
+**Grenades:** Time until detonation.
+<br>
+**Lasermine/Trigger Hurt**: Time until the next damage tick is applied.
+<br><br>
+`get_gametime() + next`
+<br>
       </td>
     </tr>
     <tr>
@@ -451,9 +458,9 @@ Last time the player "breathed"; used to inflict drowning damage while swimming.
       <td>Float</td>
       <td>
 
-The interval for inflicting the next tick of damage. For damages such as poisoning, drowning, radiation, HurtTouch, etc.
+The interval for inflicting the next tick of damage. For damages such as poisoning, drowning, radiation, HurtTouch, etc _(like `pev_dmgtime`)_.
 <br><br>
-`get_gametime() + duration`
+`get_gametime() + next`
 <br>
       </td>
     </tr>
@@ -561,7 +568,8 @@ Model index returned by `precache_model()` or `EngFunc_ModelIndex`.
       <td>Number</td>
       <td>
 
-Movement Type Constant. Further detail later
+Move type. See `MOVETYPE_` constants from `hlsdk_const.inc`
+<br>
       </td>
     </tr>
     <tr>
@@ -569,23 +577,31 @@ Movement Type Constant. Further detail later
       <td>Number</td>
       <td>
 
-Solid Type Constant.<br>SOLID_NOT = No clipping, No touching, No hitboxes<br>SOLID_TRIGGER = No clipping, Touching, No hitboxes<br>SOLID_BBOX = Clipping, Touching, Hitboxes<br>SOLID_SLIDEBOX =	Clipping, Touching, Hitboxes, Friction when moving, Players and monsters use this<br>SOLID_BSP = No Clipping, Touching, Hitboxes
+Solid type. See `SOLID_` constants from `hlsdk_const.inc`
+<br>
       </td>
     </tr>
     <tr>
       <td>pev_skin</td>
       <td>Number</td>
       <td>
-
-Selects the skin the model displays. Most models only have 1 skin (skin 0).
-      </td>
+<br>
+- **MODEL**: Selects the skin the model displays. Most models only have 1 skin _(skin 0)_.
+- **SPRITE**: See `pev_body`.
+<br>
+     </td>
     </tr>
     <tr>
       <td>pev_body</td>
       <td>Number</td>
       <td>
 
-Part of a model.<br>pev_body = 1 shows backpack in CS
+- **MODEL:**
+  - Part of a model.
+  - **[In CS]** `pev_body=1`: Shows backpack.
+- **SPRITE:**
+  - `pev_body`: Attachment Index.
+  - `pev_skin`: Index of attachet entity.<br>
       </td>
     </tr>
     <tr>
@@ -593,7 +609,7 @@ Part of a model.<br>pev_body = 1 shows backpack in CS
       <td>Number</td>
       <td>
 
-Bitsum of preset draw effects for an entity (EF_ constants in hlsdk_const.inc)
+Bitsum of preset draw effects for an entity _(`EF_` constants in `hlsdk_const.inc`)_.
       </td>
     </tr>
     <tr>
@@ -601,7 +617,10 @@ Bitsum of preset draw effects for an entity (EF_ constants in hlsdk_const.inc)
       <td>Number</td>
       <td>
 
-Amount of light shining on the entity (Used for model rendering) (0=No light 180=Fully Lit).
+Amount of light shining on the entity _(Used for model rendering)_
+<br>
+(0=No light, 180=Fully Lit)
+<br>
       </td>
     </tr>
     <tr>
@@ -609,7 +628,7 @@ Amount of light shining on the entity (Used for model rendering) (0=No light 180
       <td>Number</td>
       <td>
 
-Primary sequence the entity runs<br>If player or monster this is the sequence of the lower body parts (IE: run / sequence 4 in CS)
+Current animation sequence.
       </td>
     </tr>
     <tr>
@@ -617,7 +636,7 @@ Primary sequence the entity runs<br>If player or monster this is the sequence of
       <td>Number</td>
       <td>
 
-Secondary sequence for monsters and players that shows upper body animation (IE: ref_aim_mp5 / sequence 36 in CS)
+Movement animation sequence for player. _(0 for none)_
       </td>
     </tr>
     <tr>
@@ -809,7 +828,7 @@ Bit flag of the buttons that the player was pressing during the last think<br>IN
       <td>Number</td>
       <td>
 
-Reserved, can be freely used.
+**[In CS]** Spectator mode.
       </td>
     </tr>
     <tr>
@@ -817,7 +836,7 @@ Reserved, can be freely used.
       <td>Number</td>
       <td>
 
-Reserved, can be freely used.
+**[In CS]** Index of the player being spectated.
       </td>
     </tr>
     <tr>
