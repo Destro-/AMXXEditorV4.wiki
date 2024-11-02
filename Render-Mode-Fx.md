@@ -101,4 +101,4 @@
   20: Prevents a sprite object from scaling below a minimum size, ensuring it remains visible even when far away.
 
 - ### `kRenderFxLightMultiplier`  
-  21: [in CS/CZ] Multiplies the light on the object based on the value in `iuser4`, allowing for dynamic adjustments of brightness.
+  21: **[in CS/CZ]** Multiplies the light on the object based on the value in `iuser4`, allowing for dynamic adjustments of brightness.
