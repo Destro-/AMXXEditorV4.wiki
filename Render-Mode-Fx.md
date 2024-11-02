@@ -37,7 +37,7 @@
 <br>
 
 # Render FX
-- ### `kRenderFxNone = 0`  
+- ### `kRenderFxNone`  
   **Description**: No special rendering effect. The object is rendered as-is, without any additional animation or visual modification.
 
   **Use Case**: Default for objects that don’t require any visual effects.
