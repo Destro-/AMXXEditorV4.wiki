@@ -136,7 +136,7 @@ The weapon model displayed to the character in first person _(`v_` models)_.
       <td>Entity</td>
       <td>
 
-Chain searches for EngFunc_EntitiesInPVS.
+Chain searches for [EngFunc_EntitiesInPVS](FakeMeta-Functions#engfunc_entitiesinpvs).
       </td>
     </tr>
     <tr>
