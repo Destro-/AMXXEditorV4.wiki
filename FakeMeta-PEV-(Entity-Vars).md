@@ -732,7 +732,14 @@ Not used in CS
       <td>Number</td>
       <td>
 
--1 - No water<br>-3 - Water<br>-4 - Slim<br>-5 - Lava
+**CONTENTS_EMPTY**: _(-1)_ No water.
+<br>
+**CONTENTS_WATER**: _(-3)_ Water.
+<br>
+**CONTENTS_SLIME**: _(-4)_ Slim.
+<br>
+**CONTENTS_LAVA**: _(-5)_ Lava.
+<br>
       </td>
     </tr>
     <tr>
@@ -748,7 +755,7 @@ Not used in CS.<br>Class constant in other games (IE: DODC_GARAND / TFC_PC_SCOUT
       <td>Number</td>
       <td>
 
-Sequence of the v_ model.
+Sequence of the `v_` model.
       </td>
     </tr>
     <tr>
@@ -756,7 +763,11 @@ Sequence of the v_ model.
       <td>Number</td>
       <td>
 
+Used to prevent an ugly "un-duck" effect when the level changes _(smoothing)_.
 
+Set client-side `ref->smoothing`.
+
+**Default:** 0 _(Any other value disables smoothing)_
       </td>
     </tr>
     <tr>
@@ -764,7 +775,10 @@ Sequence of the v_ model.
       <td>Number</td>
       <td>
 
-0 - Not in the process of ducking<br>1 - In the process of ducking<br>Note: if fully crouched this returns 0
+0 - Not in the process of ducking<br>1 - In the process of ducking
+<br>
+**Note:** if fully crouched this returns 0
+<br>
       </td>
     </tr>
     <tr>
@@ -780,7 +794,8 @@ Starts at 400.0 and decreases to 0.0 then resets to 400.0 and repeats constantly
       <td>Number</td>
       <td>
 
-
+Time remaining until next sound when swimming _(1000.0 = 1sec)_.<br>
+_(Similar to `pev_flTimeStepSound` but when swimming)._
       </td>
     </tr>
     <tr>
@@ -820,7 +835,9 @@ Bit flag of the buttons that the player was pressing during the last think<br>IN
       <td>Number</td>
       <td>
 
+Determines visibility and collision between entities.
 
+See [EngFunc_SetGroupMask](https://github.com/Destro-/AMXXEditorV4/wiki/FakeMeta-Functions#engfunc_setgroupmask).
       </td>
     </tr>
     <tr>
