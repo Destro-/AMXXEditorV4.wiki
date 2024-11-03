@@ -589,7 +589,9 @@ Solid type. See `SOLID_` constants from `hlsdk_const.inc`
       <td>
 <br>
 - **MODEL**: Selects the skin the model displays. Most models only have 1 skin _(skin 0)_.
-- **SPRITE**: See `pev_body`.
+- **SPRITE:**
+  - `pev_body`: Attachment Index.
+  - `pev_skin`: Index of attachet entity.<br>
 <br>
      </td>
     </tr>
