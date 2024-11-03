@@ -330,6 +330,8 @@ Doesn't affect models. Used for such things as `env_sprites` _(stores sprite sca
       <td>
 
 The intensity of the render effects _(**0** = no effect, **255** = full effect)_.
+
+See [Render Mode](Render-Mode-Fx#render-mode).
       </td>
     </tr>
     <tr>
@@ -655,6 +657,8 @@ See [Render Mode](Render-Mode-Fx#render-mode).
       <td>
 
 The effects added to the model rendering.
+
+See [Render Fx](Render-Mode-Fx#render-fx).
       </td>
     </tr>
     <tr>
@@ -1071,7 +1075,9 @@ pev_size[i] = abs(pev_mins[i] - pev_maxs[i])
       <td>Float:[3]</td>
       <td>
 
-{R, G, B}<br>Color to use with pev_rendermode
+{R, G, B}<br>Color to use with `pev_rendermode`
+
+See [Render Mode](Render-Mode-Fx#render-mode).
       </td>
     </tr>
     <tr>
