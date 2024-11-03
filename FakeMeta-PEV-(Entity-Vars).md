@@ -704,11 +704,11 @@ _(Impulses can be found in player.cpp)_.
 <br><br>
 **Non-Mod specific impulses:**
 <br>
-**99** - Valve/Sierra Logo
+99 - Valve/Sierra Logo
 <br>
-**100** - Flashlight
+100 - Flashlight
 <br>
-**201** - Logo Spray
+201 - Logo Spray
 <br>
       </td>
     </tr>
@@ -737,7 +737,7 @@ Modifying model color _(requires a compatible texture)_.
 <br>
 ```c
 stock colormap(top, bottom)
-    return (top  0xFF) 8  (bottom  0xFF)
+    return (top & 0xFF) << 8 | (bottom & 0xFF);
 ```
 <br>
       </td>
@@ -757,11 +757,11 @@ Not used in CS
       <td>
 **0** - Not in water.
 <br>
-**1** - Waiding.
+1 - Waiding.
 <br>
-**2** - Mostly submerged.
+2 - Mostly submerged.
 <br>
-**3** - Completely submerged.
+3 - Completely submerged.
 <br>
       </td>
     </tr>
@@ -785,7 +785,9 @@ Not used in CS
       <td>Number</td>
       <td>
 
-Not used in CS.<br>Class constant in other games (IE: DODC_GARAND / TFC_PC_SCOUT)
+Class constant in other games _(IE: `DODC_GARAND` / `TFC_PC_SCOUT`)_.
+<br><br>
+**NOTE:** Not used in CS.
       </td>
     </tr>
     <tr>
@@ -805,7 +807,8 @@ Used to prevent an ugly "un-duck" effect when the level changes _(smoothing)_.
 
 Set client-side `ref->smoothing`.
 
-**Default:** 0 _(Any other value disables smoothing)_
+**Default:** 0 <br>
+_(Any other value disables smoothing)_
       </td>
     </tr>
     <tr>
@@ -813,7 +816,9 @@ Set client-side `ref->smoothing`.
       <td>Number</td>
       <td>
 
-0 - Not in the process of ducking<br>1 - In the process of ducking
+0 - Not in the process of ducking
+<br>
+1 - In the process of ducking
 <br>
 **Note:** if fully crouched this returns 0
 <br>
@@ -857,7 +862,12 @@ Seems to control which footstep sound is played. Toggles between 1.0 and 0.0 eve
       <td>Number</td>
       <td>
 
-[In CS]:<br>1 = No Shield<br>0 = Shield (Bug NPC hitbox)
+**[In CS]:**
+<br>
+1 = No Shield
+<br>
+0 = Shield _(Bug NPC hitbox)_
+<br>
       </td>
     </tr>
     <tr>
@@ -865,7 +875,7 @@ Seems to control which footstep sound is played. Toggles between 1.0 and 0.0 eve
       <td>Number</td>
       <td>
 
-Bit flag of the buttons that the player was pressing during the last think<br>IN_ constants
+Bit flag of the buttons that the player was pressing during the last think _(see `IN_` constants  in `hlsdk_const.inc`)_.
       </td>
     </tr>
     <tr>
@@ -1035,7 +1045,7 @@ Angles for model rendering.<br>[0] = Verticle (90=Looking down | -90=Looking up)
       <td>Float:[3]</td>
       <td>
 
-Rotating Velocity (More Research Coming)
+Rotating Velocity _(More Research Coming)_
       </td>
     </tr>
     <tr>
@@ -1165,7 +1175,7 @@ Reserved, can be freely used.
       <td>String</td>
       <td>
 
-The weapon model other players see as the weapon being carried by the player (p_ models)
+The weapon model other players see as the weapon being carried by the player _(`p_` models)_
       </td>
     </tr>
     <tr>
@@ -1173,7 +1183,7 @@ The weapon model other players see as the weapon being carried by the player (p_
       <td>String</td>
       <td>
 
-The weapon model displayed to the character in first person (v_ models)
+The weapon model displayed to the character in first person _(`v_` models)_
       </td>
     </tr>
   </tbody>
