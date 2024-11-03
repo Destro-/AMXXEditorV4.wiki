@@ -645,6 +645,7 @@ Bitsum of preset draw effects for an entity _(`EF_` constants in `hlsdk_const.in
 
 Amount of light shining on the entity. _(0=No light, 180=Fully Lit)_
 > [!NOTE]
+> Only Players.<br>
 > Read only, calculated on client-side and sent to server.<br>
       </td>
     </tr>
