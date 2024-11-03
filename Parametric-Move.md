@@ -1,4 +1,3 @@
-# Parametric Move Entity Variables
 Parametric Move is a clientside-only movement system that creates linear motion between two points, automatically facing the entity towards its movement direction. Commonly used for projectiles, particles and debris.
 
 ## Variables
