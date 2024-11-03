@@ -23,8 +23,10 @@
 - ### `kRenderGlow`  
   `3`<br>
   **Description**: Renders the object with a glowing effect by blending the object's color with the background color without checking the Z-buffer. This means the object will render on top of everything else, ignoring depth.
-
-  **Use Case**: Perfect for glowing objects that should appear on top of other objects or through walls, such as lights, lasers, or magical effects.
+    - Only Sprites.
+    - Wallhack effect _(limited to when the origin point is visible, so only a small part of the borders has this effect)_.
+    - Pixelated and bright.
+    - Moving away makes it larger and more transparent, getting closer makes it smaller but more solid _(kRenderFxNoDissipation disables this behavior)_.
 
 - ### `kRenderTransAlpha`  
   `4`<br>
@@ -37,7 +39,7 @@
   `5`<br>
   **Description**: Uses an additive blending effect where the object's color values are added directly to the background colors. This creates a brightening effect where higher values result in a stronger additive appearance, useful for special effects.
 
-  **Use Case**: Often used for rendering intense effects like fire, explosions, or bright lights, which require a glowing or "hot" look as they intensify the colors they overlay.
+  **Use Case**: Often used for rendering intense effects like fire, explosions, or bright lights, which require a glowing or "hot" look as they intensify the colors they overlay. It also looks great to use with holograms.
 
 <br>
 <br>
@@ -89,10 +91,10 @@
   `14:` Stops the object from fading or dissipating. The object will remain visible without any automatic fade-out.
 
 - ### `kRenderFxDistort`  
-  `15:` Adds distortion effects, such as scale, translation, or flickering, to make the object appear wavy or shifting.
+  `15:` Adds distortion effects, such as scale, translation, or flickering, to make the object appear wavy or shifting. Very similar to `kRenderFxHologram`.
 
 - ### `kRenderFxHologram`  
-  `16:` A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance.
+  `16:` A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance. Ideally used together with `kRenderTransAdd`.
 
 - ### `kRenderFxDeadPlayer`  
   `17:` Renders a player entity as dead ???. `kRenderAmt` is the player index???.
@@ -107,4 +109,4 @@
   `20:` Prevents a sprite object from scaling below a minimum size, ensuring it remains visible even when far away.
 
 - ### `kRenderFxLightMultiplier`  
-  `21:` **[in CS/CZ]** Multiplies the light on the object based on the value in `iuser4`, allowing for dynamic adjustments of brightness.
+  `21:` **[in CS/CZ]** Multiplies the light on the object based on the value in `iuser4`, allowing for dynamic adjustments of brightness.<br> _(it is not used to make it brighten; it is only useful to darken and leave the model completely black)_
