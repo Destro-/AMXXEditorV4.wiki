@@ -271,7 +271,7 @@ See [EngFunc_ChangeYaw](FakeMeta-Functions#engfunc_changeyaw).
       <td>Float</td>
       <td>
 
-Internal use for MOVETYPE_PUSH physics _(SV_Physics_Pusher() ReHLDS)_.
+Internal use for `MOVETYPE_PUSH` physics _(SV_Physics_Pusher() ReHLDS)_.
       </td>
     </tr>
     <tr>
