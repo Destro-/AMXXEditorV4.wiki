@@ -96,6 +96,22 @@ Reserved, can be freely used.
       </td>
     </tr>
     <tr>
+      <td>pev_weaponmodel2</td>
+      <td>String</td>
+      <td>
+
+The weapon model other players see as the weapon being carried by the player _(`p_` models)_.
+      </td>
+    </tr>
+    <tr>
+      <td>pev_viewmodel2</td>
+      <td>String</td>
+      <td>
+
+The weapon model displayed to the character in first person _(`v_` models)_.
+      </td>
+    </tr>
+    <tr>
       <td>pev_viewmodel</td>
       <td>*String<br>(AllocString)</td>
       <td>
@@ -1173,22 +1189,6 @@ Reserved, can be freely used.
       <td>
 
 Reserved, can be freely used.
-      </td>
-    </tr>
-    <tr>
-      <td>pev_weaponmodel2</td>
-      <td>String</td>
-      <td>
-
-The weapon model other players see as the weapon being carried by the player _(`p_` models)_.
-      </td>
-    </tr>
-    <tr>
-      <td>pev_viewmodel2</td>
-      <td>String</td>
-      <td>
-
-The weapon model displayed to the character in first person _(`v_` models)_.
       </td>
     </tr>
   </tbody>
