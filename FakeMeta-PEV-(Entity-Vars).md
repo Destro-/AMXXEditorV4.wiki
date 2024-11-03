@@ -674,7 +674,14 @@ Bitsum of all currently carried weapons for a player.
       <td>Number</td>
       <td>
 
-Flags dealing with player's death status<br>0 - alive<br>1 - dead<br>2 - respawning
+Flags dealing with player's death status:
+<br>
+**0** - Alive
+<br>
+**1** - Dead
+<br>
+**2** - Respawning
+<br>
       </td>
     </tr>
     <tr>
@@ -682,7 +689,8 @@ Flags dealing with player's death status<br>0 - alive<br>1 - dead<br>2 - respawn
       <td>Number</td>
       <td>
 
-Bit flag for what buttons are currently being held by the player<br>IN_ constants
+Bit flag for what buttons are currently being held by the player.<br>
+See `IN_` constants.
       </td>
     </tr>
     <tr>
@@ -690,7 +698,18 @@ Bit flag for what buttons are currently being held by the player<br>IN_ constant
       <td>Number</td>
       <td>
 
-When set it activates impulse commands during think (Resets to 0.0 after impulse occurs) (Impulses can be found in player.cpp).<br>Non-Mod specific impulses:<br>99 - Valve/Sierra Logo<br>100 - Flashlight<br>201 - Logo Spray
+When set it activates impulse commands during think _(Resets to 0.0 after impulse occurs)_
+<br>
+_(Impulses can be found in player.cpp)_.
+<br><br>
+**Non-Mod specific impulses:**
+<br>
+**99** - Valve/Sierra Logo
+<br>
+**100** - Flashlight
+<br>
+**201** - Logo Spray
+<br>
       </td>
     </tr>
     <tr>
@@ -698,7 +717,7 @@ When set it activates impulse commands during think (Resets to 0.0 after impulse
       <td>Number</td>
       <td>
 
-Bit flag of entity's spawn flags (SF_ constants (hlsdk_const.inc)).
+Bit flag of entity's spawn flags _(`SF_` constants in `hlsdk_const.inc`)_.
       </td>
     </tr>
     <tr>
@@ -706,7 +725,7 @@ Bit flag of entity's spawn flags (SF_ constants (hlsdk_const.inc)).
       <td>Number</td>
       <td>
 
-bit flag of entity flags (FL_ constants)
+Bit flag of entity flags _(`FL_` constants  in `hlsdk_const.inc`)_.
       </td>
     </tr>
     <tr>
@@ -714,7 +733,13 @@ bit flag of entity flags (FL_ constants)
       <td>Number</td>
       <td>
 
-modifying model color (requires a compatible texture).<br><br>stock colormap(top, bottom)<br>    return (top &amp; 0xFF) &lt;&lt; 8 | (bottom &amp; 0xFF);
+Modifying model color _(requires a compatible texture)_.
+<br>
+```c
+stock colormap(top, bottom)
+    return (top  0xFF) 8  (bottom  0xFF)
+```
+<br>
       </td>
     </tr>
     <tr>
@@ -723,14 +748,21 @@ modifying model color (requires a compatible texture).<br><br>stock colormap(top
       <td>
 
 Not used in CS
+<br>
       </td>
     </tr>
     <tr>
       <td>pev_waterlevel</td>
       <td>Number</td>
       <td>
-
-0 - Not in water<br>1 - Waiding<br>2 - Mostly submerged<br>3 - Completely submerged
+**0** - Not in water.
+<br>
+**1** - Waiding.
+<br>
+**2** - Mostly submerged.
+<br>
+**3** - Completely submerged.
+<br>
       </td>
     </tr>
     <tr>
