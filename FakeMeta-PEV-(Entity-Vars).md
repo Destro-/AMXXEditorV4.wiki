@@ -539,6 +539,8 @@ Reserved for game mod.
       <td>Float</td>
       <td>
 
+Reserved for game mod.
+<br><br>
 **[In CS] Jump penalty:**
 <br>
 When the jump button is pressed, this variable is set to 1320.0 and decreases to 0.0 rapidly.
@@ -551,6 +553,8 @@ If it has a positive value, it is used to decelerate the player while jumping.
       <td>
 
 Reserved for game mod.
+<br><br>
+**[In RegameDLL CS]** Used for noclip with air acceleration.
       </td>
     </tr>
     <tr>
