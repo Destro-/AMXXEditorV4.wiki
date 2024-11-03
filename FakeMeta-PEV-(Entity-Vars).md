@@ -118,7 +118,7 @@ The weapon model displayed to the character in first person _(`v_` models)_.
 
 > [!CAUTION]
 > **Use pev_viewmodel2.**<br>
-> The weapon model displayed to the character in first person (v_ models)
+> The weapon model displayed to the character in first person `(`v_` models)`
       </td>
     </tr>
     <tr>
@@ -128,7 +128,7 @@ The weapon model displayed to the character in first person _(`v_` models)_.
 
 > [!CAUTION]
 > **Use pev_weaponmodel2.**<br>
-> The weapon model other players see as the weapon being carried by the player (p_ models)
+> The weapon model other players see as the weapon being carried by the player `(`p_` models)`
       </td>
     </tr>
     <tr>
