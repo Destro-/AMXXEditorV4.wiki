@@ -914,7 +914,7 @@ See [EngFunc_SetGroupMask](https://github.com/Destro-/AMXXEditorV4/wiki/FakeMeta
       <td>
 
 Reserved for game mod.
-<br>
+<br><br>
 **[In CS]** Spectator mode.
       </td>
     </tr>
@@ -924,7 +924,7 @@ Reserved for game mod.
       <td>
 	  
 Reserved for game mod.
-<br>
+<br><br>
 **[In CS]** Index of the player being spectated.
       </td>
     </tr>
@@ -934,7 +934,7 @@ Reserved for game mod.
       <td>
 
 Reserved for game mod.
-<br>
+<br><br>
 **[In CS]** Extra Player Flags<br>
 
 > **PLAYER_CAN_SHOOT**                (1<<0)<br>
@@ -952,7 +952,7 @@ Reserved for game mod.
       <td>
 
 Reserved for game mod.
-<br>
+<br><br>
 **[In CS]** Determine if a player is on a train or not _(0/1)_.
       </td>
     </tr>
