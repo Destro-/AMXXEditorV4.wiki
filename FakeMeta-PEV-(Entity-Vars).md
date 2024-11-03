@@ -643,7 +643,7 @@ Bitsum of preset draw effects for an entity _(`EF_` constants in `hlsdk_const.in
       <td>Number</td>
       <td>
 
-Amount of light shining on the entity _(Used for model rendering)_
+Amount of light shining on the entity _(read only, calculated on client side and sent to server)_
 <br>
 (0=No light, 180=Fully Lit)
 <br>
