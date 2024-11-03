@@ -645,6 +645,8 @@ Movement animation sequence for player. _(0 for none)_
       <td>
 
 The type of rendering for the model / how the model is rendered.
+
+See [Render Mode](Render-Mode-Fx#render-mode).
       </td>
     </tr>
     <tr>
