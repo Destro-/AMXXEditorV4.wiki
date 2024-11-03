@@ -354,7 +354,7 @@ Score Frags _(scoreInfo message is sender in next clientupdate)_.
       <td>Float</td>
       <td>
 
-Damage multiplyer:
+Damage multiplier:
 <br>
 **0.0** = Invincible
 <br>
