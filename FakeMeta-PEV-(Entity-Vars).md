@@ -215,7 +215,7 @@ See [Parametric Move](Parametric-Move)
       <td>Float</td>
       <td>
 
-Start time.
+See [Parametric Move](Parametric-Move)
       </td>
     </tr>
     <tr>
@@ -996,7 +996,7 @@ Angles for player view rendering. Same numbers as angles.
       <td>Float:[3]</td>
       <td>
 
-
+See [Parametric Move](Parametric-Move)
       </td>
     </tr>
     <tr>
@@ -1004,7 +1004,7 @@ Angles for player view rendering. Same numbers as angles.
       <td>Float:[3]</td>
       <td>
 
-
+See [Parametric Move](Parametric-Move)
       </td>
     </tr>
     <tr>
