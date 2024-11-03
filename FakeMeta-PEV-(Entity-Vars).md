@@ -239,7 +239,7 @@ See [Parametric Move](Parametric-Move)
       <td>Float</td>
       <td>
 
-?
+See [EngFunc_ChangePitch](FakeMeta-Functions#engfunc_changepitch).
       </td>
     </tr>
     <tr>
@@ -247,7 +247,7 @@ See [Parametric Move](Parametric-Move)
       <td>Float</td>
       <td>
 
-?
+See [EngFunc_ChangeYaw](FakeMeta-Functions#engfunc_changeyaw).
       </td>
     </tr>
     <tr>
@@ -255,7 +255,7 @@ See [Parametric Move](Parametric-Move)
       <td>Float</td>
       <td>
 
-?
+See [EngFunc_ChangePitch](FakeMeta-Functions#engfunc_changepitch).
       </td>
     </tr>
     <tr>
@@ -263,7 +263,7 @@ See [Parametric Move](Parametric-Move)
       <td>Float</td>
       <td>
 
-?
+See [EngFunc_ChangeYaw](FakeMeta-Functions#engfunc_changeyaw).
       </td>
     </tr>
     <tr>
@@ -271,7 +271,7 @@ See [Parametric Move](Parametric-Move)
       <td>Float</td>
       <td>
 
-?
+Internal use for MOVETYPE_PUSH physics _(SV_Physics_Pusher() ReHLDS)_.
       </td>
     </tr>
     <tr>
