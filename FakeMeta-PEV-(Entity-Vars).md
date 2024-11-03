@@ -1121,7 +1121,8 @@ pev_size[i] = abs(pev_mins[i] - pev_maxs[i])
       <td>Float:[3]</td>
       <td>
 
-{R, G, B}<br>Color to use with `pev_rendermode`
+Color to use with `pev_rendermode`.<br>
+{R, G, B}
 
 See [Render Mode](Render-Mode-Fx#render-mode).
       </td>
