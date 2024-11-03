@@ -12,7 +12,7 @@
       <td>String</td>
       <td>
 
-Type of entity _(Value of this controls what code handles the entity's think at pev_nextthink)_.
+Type of entity *(Value of this controls what code handles the entity's think at `pev_nextthink`)*.
       </td>
     </tr>
     <tr>
@@ -20,7 +20,9 @@ Type of entity _(Value of this controls what code handles the entity's think at 
       <td>String</td>
       <td>
 
-This is the name of the global variable _(set by an env_global entity)_ that can be used to control the state of the entity.
+This is the name of the global variable *(set by an `env_global entity`)* that can be used to control the state of the entity.
+<br><br>
+See [Tutorial: Globals](https://twhl.info/wiki/page/Tutorial%3A_Globals)
       </td>
     </tr>
     <tr>
@@ -100,7 +102,7 @@ Reserved for game mod.
       <td>String</td>
       <td>
 
-The weapon model displayed to the character in first person (`v_` models).
+The weapon model displayed to the character in first person *(`v_` models)*.
       </td>
     </tr>
     <tr>
@@ -108,7 +110,7 @@ The weapon model displayed to the character in first person (`v_` models).
       <td>String</td>
       <td>
 
-The weapon model other players see as the weapon being carried by the player (`p_` models).
+The weapon model other players see as the weapon being carried by the player *(`p_` models)*.
       </td>
     </tr>
     <tr>
@@ -118,7 +120,7 @@ The weapon model other players see as the weapon being carried by the player (`p
 
 > [!CAUTION]
 > **Use pev_viewmodel2.**<br>
-> The weapon model displayed to the character in first person (`v_` models)
+> The weapon model displayed to the character in first person *(`v_` models)*.
       </td>
     </tr>
     <tr>
@@ -128,7 +130,7 @@ The weapon model other players see as the weapon being carried by the player (`p
 
 > [!CAUTION]
 > **Use pev_weaponmodel2.**<br>
-> The weapon model other players see as the weapon being carried by the player (`p_` models)
+> The weapon model other players see as the weapon being carried by the player *(`p_` models)*.
       </td>
     </tr>
     <tr>
