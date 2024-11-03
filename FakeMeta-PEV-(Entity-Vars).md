@@ -1123,6 +1123,14 @@ See [Render Mode](Render-Mode-Fx#render-mode).
       </td>
     </tr>
     <tr>
+      <td>pev_punchangle</td>
+      <td>Float:[3]</td>
+      <td>
+
+[2] Offset of `v_angles` usually due to recoil or being shot. `pev_punchangles` decreases to 0.0 gradually/automatically.
+      </td>
+    </tr>
+    <tr>
       <td>pev_view_ofs</td>
       <td>Float:[3]</td>
       <td>
@@ -1160,14 +1168,6 @@ Reserved, can be freely used.
       <td>
 
 Reserved, can be freely used.
-      </td>
-    </tr>
-    <tr>
-      <td>pev_punchangle</td>
-      <td>Float:[3]</td>
-      <td>
-
-[2] Offset of v_angles usually due to recoil or being shot. pev_punchangles decreases to 0.0 gradually/automatically.
       </td>
     </tr>
     <tr>
