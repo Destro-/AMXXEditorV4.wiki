@@ -789,7 +789,7 @@ Not used in CS
 
 Class constant in other games _(IE: `DODC_GARAND` / `TFC_PC_SCOUT`)_.
 <br><br>
-**NOTE:** Not used in CS.
+**Note:** Not used in CS.
       </td>
     </tr>
     <tr>
