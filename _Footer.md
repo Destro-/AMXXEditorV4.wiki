@@ -1,6 +1,7 @@
-## Mirror:
+## This WIKI:
 #### [[FakeMeta Functions|FakeMeta-Functions]]
 #### [FakeMeta PEV (Entity Vars)](https://github.com/Destro-/AMXXEditorV4/wiki/FakeMeta-PEV-(Entity-Vars))
+#### [Render Mode Fx](https://github.com/Destro-/AMXXEditorV4/wiki/Render-Mode-Fx)
 
 ## AlliedModders:
 #### [Half-Life 1 Game Events](https://wiki.alliedmods.net/Half-life_1_game_events)
