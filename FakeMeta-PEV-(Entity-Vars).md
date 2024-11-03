@@ -650,7 +650,7 @@ Movement animation sequence for player. _(0 for none)_
       <td>Number</td>
       <td>
 
-The type of rendering for the model / how the model is rendered.
+The mode of texture rendering.
 
 See [Render Mode](Render-Mode-Fx#render-mode).
       </td>
@@ -660,7 +660,7 @@ See [Render Mode](Render-Mode-Fx#render-mode).
       <td>Number</td>
       <td>
 
-The effects added to the model rendering.
+The effects added to the entity rendering.
 
 See [Render Fx](Render-Mode-Fx#render-fx).
       </td>
