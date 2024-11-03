@@ -92,7 +92,7 @@ Reserved, can be freely used _(This is the stop sound for doors)_.
       <td>String</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -191,7 +191,7 @@ The index of the entity we're standing on.
       <td>Entity</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -199,7 +199,7 @@ Reserved, can be freely used.
       <td>Entity</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -207,7 +207,7 @@ Reserved, can be freely used.
       <td>Entity</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -215,7 +215,7 @@ Reserved, can be freely used.
       <td>Entity</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -531,7 +531,7 @@ GameDll uses `m_flFallVelocity`.
       <td>Float</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -550,7 +550,7 @@ If it has a positive value, it is used to decelerate the player while jumping.
       <td>Float</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -558,7 +558,7 @@ Reserved, can be freely used.
       <td>Float</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -913,6 +913,8 @@ See [EngFunc_SetGroupMask](https://github.com/Destro-/AMXXEditorV4/wiki/FakeMeta
       <td>Number</td>
       <td>
 
+Reserved for game mod.
+<br>
 **[In CS]** Spectator mode.
       </td>
     </tr>
@@ -920,7 +922,9 @@ See [EngFunc_SetGroupMask](https://github.com/Destro-/AMXXEditorV4/wiki/FakeMeta
       <td>pev_iuser2</td>
       <td>Number</td>
       <td>
-
+	  
+Reserved for game mod.
+<br>
 **[In CS]** Index of the player being spectated.
       </td>
     </tr>
@@ -929,7 +933,17 @@ See [EngFunc_SetGroupMask](https://github.com/Destro-/AMXXEditorV4/wiki/FakeMeta
       <td>Number</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
+<br>
+**[In CS]** Extra Player Flags<br>
+
+> **PLAYER_CAN_SHOOT**                (1<<0)<br>
+> **PLAYER_FREEZE_TIME_OVER**         (1<<1)<br>
+> **PLAYER_IN_BOMB_ZONE**             (1<<2)<br>
+> **PLAYER_HOLDING_SHIELD**           (1<<3)<br>
+> **PLAYER_PREVENT_DUCK**             (1<<4)<br>
+> **PLAYER_PREVENT_CLIMB**            (1<<5)  _(The player can't climb ladder)_<br>
+> **PLAYER_PREVENT_JUMP**             (1<<6)<br>
       </td>
     </tr>
     <tr>
@@ -937,7 +951,9 @@ Reserved, can be freely used.
       <td>Number</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
+<br>
+**[In CS]** Determine if a player is on a train or not _(0/1)_.
       </td>
     </tr>
     <tr>
@@ -1164,7 +1180,7 @@ Permanent version of `pev_punchangle`.
       <td>Float:[3]</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -1172,7 +1188,7 @@ Reserved, can be freely used.
       <td>Float:[3]</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -1180,7 +1196,7 @@ Reserved, can be freely used.
       <td>Float:[3]</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
     <tr>
@@ -1188,7 +1204,7 @@ Reserved, can be freely used.
       <td>Float:[3]</td>
       <td>
 
-Reserved, can be freely used.
+Reserved for game mod.
       </td>
     </tr>
   </tbody>
