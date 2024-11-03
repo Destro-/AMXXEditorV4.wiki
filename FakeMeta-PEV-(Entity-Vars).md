@@ -587,12 +587,13 @@ Solid type. See `SOLID_` constants from `hlsdk_const.inc`
       <td>pev_skin</td>
       <td>Number</td>
       <td>
+
+**MODEL**:<br>
+ **-** Selects the skin the model displays. Most models only have 1 skin _(skin 0)_.<br>
 <br>
-- **MODEL**: Selects the skin the model displays. Most models only have 1 skin _(skin 0)_.
-- **SPRITE:**
-  - `pev_body`: Attachment Index.
-  - `pev_skin`: Index of attachet entity.<br>
-<br>
+**SPRITE:**<br>
+ **-** `pev_body`: Attachment Index.<br>
+ **-** `pev_skin`: Index of attachet entity.<br>
      </td>
     </tr>
     <tr>
@@ -600,12 +601,13 @@ Solid type. See `SOLID_` constants from `hlsdk_const.inc`
       <td>Number</td>
       <td>
 
-- **MODEL:**
-  - Part of a model.
-  - **[In CS]** `pev_body=1`: Shows backpack.
-- **SPRITE:**
-  - `pev_body`: Attachment Index.
-  - `pev_skin`: Index of attachet entity.<br>
+**MODEL:**<br>
+ **-** Show sub-model.<br>
+ **-** **[In CS]** `pev_body=1`: Shows backpack.<br>
+<br>
+**SPRITE:**<br>
+ **-** `pev_body`: Attachment Index.<br>
+ **-** `pev_skin`: Index of attachet entity.<br>
       </td>
     </tr>
     <tr>
