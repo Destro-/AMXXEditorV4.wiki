@@ -23,10 +23,10 @@
 - ### `kRenderGlow`  
   `3`<br>
   **Description**: Renders the object with a glowing effect by blending the object's color with the background color without checking the Z-buffer. This means the object will render on top of everything else, ignoring depth.
-    - Only Sprites.
     - Wallhack effect _(limited to when the origin point is visible, so only a small part of the borders has this effect)_.
     - Pixelated and bright.
     - Moving away makes it larger and more transparent, getting closer makes it smaller but more solid _(kRenderFxNoDissipation disables this behavior)_.
+    - **Only Sprites.**
 
 - ### `kRenderTransAlpha`  
   `4`<br>
@@ -101,12 +101,19 @@
 
 - ### `kRenderFxExplode`  
   `18:` Causes the object to grow rapidly in scale, simulating an explosion effect.
+   - Not working in CS???, broken code.
+   - **Only Models.**
 
 - ### `kRenderFxGlowShell`  
   `19:` Adds a glowing shell around the object, giving it an aura or outline that emits light.
+  - **Only Models.**
 
 - ### `kRenderFxClampMinScale`  
   `20:` Prevents a sprite object from scaling below a minimum size, ensuring it remains visible even when far away.
+  - **Only Sprites.**
 
 - ### `kRenderFxLightMultiplier`  
-  `21:` **[in CS/CZ]** Multiplies the light on the object based on the value in `iuser4`, allowing for dynamic adjustments of brightness.<br> _(it is not used to make it brighten; it is only useful to darken and leave the model completely black)_
+  `21:` Multiplies the light on the object based on the value in `iuser4`, allowing for dynamic adjustments of brightness.
+  - It is not used to make it brighten; it is only useful to darken and leave the model completely black.
+  - **Only Models.**
+  - **Only CS/CZ ?.** 
