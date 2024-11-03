@@ -160,7 +160,7 @@ Enemy, used for NPCs.
       <td>Entity</td>
       <td>
 
-Contains the entity's index that this entity is following. This is only in effect if this ent's movetype is `MOVETYPE_FOLLOW`.
+Entity pointer when `MOVETYPE_FOLLOW`.
 <br><br>
 **Example:**
 ```c
@@ -622,7 +622,7 @@ Solid type. See `SOLID_` constants from `hlsdk_const.inc`
       <td>
 
 **MODEL:**<br>
- **-** Show sub-model.<br>
+ **-** Sub-model selection.<br>
  **-** **[In CS]** `pev_body=1`: Shows backpack.<br>
 <br>
 **SPRITE:**<br>
@@ -1085,7 +1085,11 @@ Angles for model rendering.<br>[0] = Verticle (90=Looking down | -90=Looking up)
       <td>Float:[3]</td>
       <td>
 
-Rotating Velocity _(More Research Coming)_.
+Rotating Velocity _(angular velocity)_.
+<br>
+>avelocity[0] = pitch;<br>
+>avelocity[1] = yaw;<br>
+>avelocity[2] = roll;<br>
       </td>
     </tr>
     <tr>
@@ -1093,7 +1097,7 @@ Rotating Velocity _(More Research Coming)_.
       <td>Float:[3]</td>
       <td>
 
-Angles for player view rendering. Same numbers as angles.
+Viewing angle _(player only)_.
       </td>
     </tr>
     <tr>
@@ -1176,7 +1180,7 @@ See [Render Mode](Render-Mode-Fx#render-mode).
       <td>Float:[3]</td>
       <td>
 
-Permanent version of `pev_punchangle`.
+Eye position.
       </td>
     </tr>
     <tr>
