@@ -841,3 +841,25 @@ See a mutemenu plugin.
 engfunc(EngFunc_GetClientListening, iReceiver, iSender)
 engfunc(EngFunc_SetClientListening, iReceiver, iSender, bool:Listen)
 ```
+
+***
+
+# EngFunc_ChangePitch
+Smoothly adjusts entity's pitch (vertical rotation) towards target angle.
+
+```c
+engfunc(EngFunc_ChangePitch, entity)
+```
+- `pev_idealpitch`: Target angle.
+- `pev_pitch_speed`: Rotation speed.
+
+***
+
+# EngFunc_ChangeYaw
+Smoothly adjusts entity's yaw (horizontal rotation) towards target angle.
+
+```c
+engfunc(EngFunc_ChangeYaw, entity)
+```
+- `pev_ideal_yaw`: Target angle.
+- `pev_yaw_speed`: Rotation speed.
