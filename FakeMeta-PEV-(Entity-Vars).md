@@ -159,7 +159,7 @@ set_pev(ent,pev_aiment,index);
       <td>Entity</td>
       <td>
 
-Parent of this entity. For weapons this entity is the player.
+Parent of this entity. For weapons, this entity is the player _(the entity state is not sent to the owner)_.
       </td>
     </tr>
     <tr>
@@ -207,7 +207,7 @@ Reserved, can be freely used.
       <td>Float</td>
       <td>
 
-Collision time.
+See [Parametric Move](Parametric-Move)
       </td>
     </tr>
     <tr>
