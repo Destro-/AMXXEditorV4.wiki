@@ -704,11 +704,11 @@ _(Impulses can be found in player.cpp)_.
 <br><br>
 **Non-Mod specific impulses:**
 <br>
-99 - Valve/Sierra Logo
+**99** - Valve/Sierra Logo
 <br>
-100 - Flashlight
+**100** - Flashlight
 <br>
-201 - Logo Spray
+**201** - Logo Spray
 <br>
       </td>
     </tr>
@@ -757,11 +757,11 @@ Not used in CS
       <td>
 **0** - Not in water.
 <br>
-1 - Waiding.
+**1** - Waiding.
 <br>
-2 - Mostly submerged.
+**2** - Mostly submerged.
 <br>
-3 - Completely submerged.
+**3** - Completely submerged.
 <br>
       </td>
     </tr>
@@ -816,11 +816,11 @@ _(Any other value disables smoothing)_
       <td>Number</td>
       <td>
 
-0 - Not in the process of ducking
+**0** - Not in the process of ducking.
 <br>
-1 - In the process of ducking
+**1** - In the process of ducking.
 <br>
-**Note:** if fully crouched this returns 0
+**Note:** If fully crouched this returns 0.
 <br>
       </td>
     </tr>
@@ -864,9 +864,9 @@ Seems to control which footstep sound is played. Toggles between 1.0 and 0.0 eve
 
 **[In CS]:**
 <br>
-1 = No Shield
+**1** = No Shield.
 <br>
-0 = Shield _(Bug NPC hitbox)_
+**0** = Shield _(Bug NPC hitbox)_.
 <br>
       </td>
     </tr>
@@ -925,7 +925,7 @@ Reserved, can be freely used.
       <td>Byte (0-255)</td>
       <td>
 
-Bone controller setting
+Bone controller setting.
       </td>
     </tr>
     <tr>
@@ -933,7 +933,7 @@ Bone controller setting
       <td>Byte (0-255)</td>
       <td>
 
-Bone controller setting
+Bone controller setting.
       </td>
     </tr>
     <tr>
@@ -941,7 +941,7 @@ Bone controller setting
       <td>Byte (0-255)</td>
       <td>
 
-Bone controller setting
+Bone controller setting.
       </td>
     </tr>
     <tr>
@@ -949,7 +949,7 @@ Bone controller setting
       <td>Byte (0-255)</td>
       <td>
 
-Bone controller setting
+Bone controller setting.
       </td>
     </tr>
     <tr>
@@ -957,7 +957,7 @@ Bone controller setting
       <td>Byte (0-255)</td>
       <td>
 
-Blending amount between sub-sequences
+Blending amount between sub-sequences.
       </td>
     </tr>
     <tr>
@@ -965,7 +965,7 @@ Blending amount between sub-sequences
       <td>Byte (0-255)</td>
       <td>
 
-Blending amount between sub-sequences
+Blending amount between sub-sequences.
       </td>
     </tr>
     <tr>
@@ -973,7 +973,7 @@ Blending amount between sub-sequences
       <td>Array[]</td>
       <td>
 
-[4] Bone controller setting (0..255)
+[4] Bone controller setting.
       </td>
     </tr>
     <tr>
@@ -981,7 +981,7 @@ Blending amount between sub-sequences
       <td>Array[]</td>
       <td>
 
-[2] Blending amount between sub-sequences (0..255)
+[2] Blending amount between sub-sequences.
       </td>
     </tr>
     <tr>
@@ -989,7 +989,7 @@ Blending amount between sub-sequences
       <td>Float:[3]</td>
       <td>
 
-Location of the entity in the map
+Location of the entity in the map.
       </td>
     </tr>
     <tr>
@@ -997,7 +997,7 @@ Location of the entity in the map
       <td>Float:[3]</td>
       <td>
 
-Doesn't seem to be used anymore
+Doesn't seem to be used anymore.
       </td>
     </tr>
     <tr>
@@ -1005,7 +1005,7 @@ Doesn't seem to be used anymore
       <td>Float:[3]</td>
       <td>
 
-Vector speed of entity
+Vector speed of entity.
       </td>
     </tr>
     <tr>
@@ -1045,7 +1045,7 @@ Angles for model rendering.<br>[0] = Verticle (90=Looking down | -90=Looking up)
       <td>Float:[3]</td>
       <td>
 
-Rotating Velocity _(More Research Coming)_
+Rotating Velocity _(More Research Coming)_.
       </td>
     </tr>
     <tr>
@@ -1093,7 +1093,7 @@ pev_origin[i] + pev_maxs[i] + 1
       <td>Float:[3]</td>
       <td>
 
-Negative distance away from the origin on each axis the entity is touchable / clippable
+Negative distance away from the origin on each axis the entity is touchable / clippable.
       </td>
     </tr>
     <tr>
@@ -1101,7 +1101,7 @@ Negative distance away from the origin on each axis the entity is touchable / cl
       <td>Float:[3]</td>
       <td>
 
-Positive distance away from the origin on each axis the entity is touchable / clippable
+Positive distance away from the origin on each axis the entity is touchable / clippable.
       </td>
     </tr>
     <tr>
@@ -1127,7 +1127,7 @@ See [Render Mode](Render-Mode-Fx#render-mode).
       <td>Float:[3]</td>
       <td>
 
-Permanent version of pev_punchangle
+Permanent version of `pev_punchangle`.
       </td>
     </tr>
     <tr>
@@ -1167,7 +1167,7 @@ Reserved, can be freely used.
       <td>Float:[3]</td>
       <td>
 
-[2] Offset of v_angles usually due to recoil or being shot. pev_punchangles decreases to 0.0 gradually/automatically
+[2] Offset of v_angles usually due to recoil or being shot. pev_punchangles decreases to 0.0 gradually/automatically.
       </td>
     </tr>
     <tr>
@@ -1175,7 +1175,7 @@ Reserved, can be freely used.
       <td>String</td>
       <td>
 
-The weapon model other players see as the weapon being carried by the player _(`p_` models)_
+The weapon model other players see as the weapon being carried by the player _(`p_` models)_.
       </td>
     </tr>
     <tr>
@@ -1183,7 +1183,7 @@ The weapon model other players see as the weapon being carried by the player _(`
       <td>String</td>
       <td>
 
-The weapon model displayed to the character in first person _(`v_` models)_
+The weapon model displayed to the character in first person _(`v_` models)_.
       </td>
     </tr>
   </tbody>
