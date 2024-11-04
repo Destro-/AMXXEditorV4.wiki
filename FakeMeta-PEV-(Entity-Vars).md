@@ -715,8 +715,7 @@ Flags dealing with player's death status:
       <td>Number</td>
       <td>
 
-Bit flag for what buttons are currently being held by the player.<br>
-See `IN_` constants.
+Bit flag for what buttons are currently being held by the player *(`IN_` constants in `hlsdk_const.inc`)*.
       </td>
     </tr>
     <tr>
@@ -743,7 +742,7 @@ _(Impulses can be found in player.cpp)_.
       <td>Number</td>
       <td>
 
-Bit flag of entity's spawn flags _(`SF_` constants in `hlsdk_const.inc`)_.
+Bit flag of entity's spawn flags *(`SF_` constants in `hlsdk_const.inc`)*.
       </td>
     </tr>
     <tr>
@@ -751,7 +750,7 @@ Bit flag of entity's spawn flags _(`SF_` constants in `hlsdk_const.inc`)_.
       <td>Number</td>
       <td>
 
-Bit flag of entity flags _(`FL_` constants  in `hlsdk_const.inc`)_.
+Bit flag of entity flags *(`FL_` constants  in `hlsdk_const.inc`)*.
       </td>
     </tr>
     <tr>
@@ -901,7 +900,7 @@ Seems to control which footstep sound is played. Toggles between 1.0 and 0.0 eve
       <td>Number</td>
       <td>
 
-Bit flag of the buttons that the player was pressing during the last think _(see `IN_` constants  in `hlsdk_const.inc`)_.
+Bit flag of the buttons that the player was pressing during the last think *(`IN_` constants  in `hlsdk_const.inc`)*.
       </td>
     </tr>
     <tr>
