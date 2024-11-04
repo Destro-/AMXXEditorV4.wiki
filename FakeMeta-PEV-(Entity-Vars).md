@@ -339,7 +339,7 @@ The frames per second _(FPS)_ the current sequence is playing at _(-8.0x to 8.0x
       <td>Float</td>
       <td>
 
-Doesn't affect models. Used for such things as `env_sprites` _(stores sprite scale)_ or env_shooter _(stores gib size)_.
+Scale sprite size _(1.0 normal size)_.
       </td>
     </tr>
     <tr>
