@@ -14,4 +14,4 @@ Parametric Move is a clientside-only movement system that creates linear motion 
   Time when the entity should reach its destination.
 
 >[!NOTE]
-> This system only affects entity's origin and angles, no collision or physics are handled.
+> This movement system only affects entity's origin and angles, no collision or physics are handled.
