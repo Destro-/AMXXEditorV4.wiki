@@ -863,3 +863,13 @@ engfunc(EngFunc_ChangeYaw, entity)
 ```
 - `pev_ideal_yaw`: Target angle.
 - `pev_yaw_speed`: Rotation speed.
+
+***
+
+# EngFunc_GetEntityIllum
+Return `pev_light_level`. Amount of light shining on the entity. _(0=No light, 180=Fully Lit)_
+
+```c
+engfunc(EngFunc_GetEntityIllum, player)
+
+```
