@@ -788,6 +788,8 @@ Based on `svc_sound`, same as `emit_sound()`,
 ```c
 engfunc(EngFunc_EmitSound, entity, channel, const sound[], Float:volume, Float:attenuation, flags, pitch)
 
+// Same, but custom msg dest.
+engfunc(EngFunc_BuildSoundMsg, entity, channel, const sound[], Float:volume, Float:attenuation, flags, pitch, msg_dest, msg_type, const Float:origin[3] = {0,0,0}, player = 0)
 ```
 
 ***
