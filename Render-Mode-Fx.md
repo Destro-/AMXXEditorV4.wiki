@@ -117,3 +117,4 @@
   - It is not used to make it brighten; it is only useful to darken and leave the model completely black.
   - **Only Models.**
   - **Only CS/CZ ?.** 
+  - **`iuser4` not affect players** _(maybe if set to addToFullpack...)_
