@@ -869,6 +869,10 @@ engfunc(EngFunc_ChangeYaw, entity)
 # EngFunc_GetEntityIllum
 Return `pev_light_level`. Amount of light shining on the entity. _(0=No light, 180=Fully Lit)_
 
+> [!NOTE]
+> Only Players.<br>
+> Read only, calculated on client-side and sent to server.<br>
+
 ```c
 engfunc(EngFunc_GetEntityIllum, player)
 
