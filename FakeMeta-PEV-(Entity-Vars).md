@@ -54,7 +54,7 @@ The name given to this entity that another entity searches for to handle it.
       <td>String</td>
       <td>
 
-Player or NPC name.
+Player or NPC name. _(only read for players)_
       </td>
     </tr>
     <tr>
