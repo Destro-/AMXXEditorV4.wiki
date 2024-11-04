@@ -7,7 +7,7 @@
 #define ET_FRAGMENTED	4
 
 // state->eflags values
-#define EFLAG_SLERP                 1   // do studio interpolation of this entity
+#define EFLAG_SLERP	1   // do studio interpolation of this entity
 
 
 ```
