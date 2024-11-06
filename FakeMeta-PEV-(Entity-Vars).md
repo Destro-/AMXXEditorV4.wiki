@@ -78,7 +78,7 @@ Noise variables do different things for different ents.
       <td>String</td>
       <td>
 
-Reserved, can be freely used _(This is the move sound for doors)_.
+Reserved for game mod. _(This is the move sound for doors)_.
       </td>
     </tr>
     <tr>
@@ -86,7 +86,7 @@ Reserved, can be freely used _(This is the move sound for doors)_.
       <td>String</td>
       <td>
 
-Reserved, can be freely used _(This is the stop sound for doors)_.
+Reserved for game mod. _(This is the stop sound for doors)_.
       </td>
     </tr>
     <tr>
