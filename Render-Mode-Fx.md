@@ -94,10 +94,10 @@
   `15:` Adds distortion effects, such as scale, translation, or flickering, to make the object appear wavy or shifting. Very similar to `kRenderFxHologram`.
 
 - ### `kRenderFxHologram`  
-  `16:` A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance. Ideally used together with `kRenderTransAdd`.
+  `16:` A hologram-like effect combining distortion and fading with distance, giving the object a holographic appearance. Ideally used together with `kRenderTransAdd` .
 
 - ### `kRenderFxDeadPlayer`  
-  `17:` Renders a player entity as dead ???. `kRenderAmt` is the player index???.
+  `17:` Renders a player entity as dead ???. `kRenderAmt`  is the player index??? .
 
 - ### `kRenderFxExplode`  
   `18:` Causes the object to grow rapidly in scale, simulating an explosion effect.
