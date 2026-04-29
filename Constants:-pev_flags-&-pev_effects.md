@@ -1,4 +1,5 @@
 
+## EF_
 ```cpp
 #define EF_BRIGHTFIELD          1    // Swirling cloud of particles
 #define EF_MUZZLEFLASH          2    // Single frame ELIGHT on entity attachment 0
@@ -16,7 +17,7 @@
 #define EF_FOLLOWKEEPRENDER     32768 // the entity following will not copy the render
 ```
 
-
+## FL_
 ```cpp
 #define FL_FLY                          (1<<0)  // Changes the SV_Movestep() behavior to not need to be on ground
 #define FL_SWIM                         (1<<1)  // Changes the SV_Movestep() behavior to not need to be on ground (but stay in water)
