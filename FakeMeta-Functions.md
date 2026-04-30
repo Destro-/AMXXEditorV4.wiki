@@ -593,6 +593,15 @@ engfunc(EngFunc_SetOrigin, iEnt, Float:Origin[3]);
 entity_set_origin(index, Float:NewOrigin[3]);
 ```
 
+> [!NOTE]
+> `EngFunc_SetOrigin` (and `entity_set_origin`) **does more than just set the origin**:
+> - Calls internal engine logic (`SV_LinkEdict`)
+> - Recalculates bounding box (`absmin` / `absmax`)
+> - Updates spatial partitioning (collision system)
+> - Ensures the entity is correctly considered for physics and collisions
+> - Solid entities with `MOVETYPE_NONE` **do not automatically relink**, so failing to use `SetOrigin` will leave them in an invalid collision state permanently.
+> - Solid entities with active movetypes (e.g. `MOVETYPE_TOSS`, `MOVETYPE_FLY`, etc.) auto engine relinks them during movement.
+
 ***
 
 # EngFunc_MoveToOrigin
