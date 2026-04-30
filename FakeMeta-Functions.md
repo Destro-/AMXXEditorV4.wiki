@@ -641,12 +641,15 @@ engfunc(EngFunc_WalkMove, entity, Float:yaw, dist, iMode)
 
 You get yaw using `EngFunc_VecToYaw` to convert vector to yaw _(it returns a float value)_
 
-**iMode possible values:**
+**`iMode` possible values:**
 ```c
 #define WALKMOVE_NORMAL                 0           // Normal walkmove
 #define WALKMOVE_WORLDONLY              1           // Doesn't hit ANY entities, no matter what the solid type
 #define WALKMOVE_CHECKONLY              2           // Move, but don't touch triggers 
 ```
+
+>[!WARNING]
+> Only work with `pev->flags` & ( `FL_SWIM` | `FL_FLY` | `FL_ONGROUND` )
 
 ***
 
