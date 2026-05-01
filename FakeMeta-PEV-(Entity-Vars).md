@@ -585,6 +585,9 @@ Reserved for game mod.
       <td>
 
 Model index returned by `precache_model()` or `EngFunc_ModelIndex`.
+> [!NOTE]
+> - It is the value sent to the client to determine which model to render. The client resolves this index using its precache list.
+> - Does not work for players render (but it does for server-side hitboxes).
       </td>
     </tr>
     <tr>
